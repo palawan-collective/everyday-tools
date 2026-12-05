@@ -1,6 +1,7 @@
-Fizzdoc — third-party licenses
+MerQato Tools — third-party licenses
 
-Fizzdoc is licensed under the Apache License 2.0 (see LICENSE and NOTICE at
+MerQato Tools is a deployment of the open-source Fizzdoc project, licensed
+under the Apache License 2.0 (see LICENSE and NOTICE at
 https://github.com/kingrishabdugar/fizzdoc). The website bundles the following
 third-party open-source components. Their copyright notices and licenses are
 reproduced below, as those licenses require.
