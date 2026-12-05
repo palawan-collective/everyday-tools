@@ -178,8 +178,8 @@ export async function rasterize(
   onProgress?: (fraction: number) => void,
 ): Promise<Output> {
   const out = await PDFDocument.create();
-  out.setProducer('Fizzdoc');
-  out.setCreator('Fizzdoc');
+  out.setProducer('MerQato Tools');
+  out.setCreator('MerQato Tools');
   const texture = look === 'scanned' ? grain() : undefined;
   let marked = 0;
   let font: PDFRef | undefined;

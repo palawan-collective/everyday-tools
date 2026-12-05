@@ -591,8 +591,8 @@ function setUp(op: ToolOp) {
   function noteOfflineReady() {
     if (!navigator.serviceWorker?.controller) return;
     try {
-      if (localStorage.getItem(`fizzdoc-offline-${op}`)) return;
-      localStorage.setItem(`fizzdoc-offline-${op}`, '1');
+      if (localStorage.getItem(`merqato-offline-${op}`)) return;
+      localStorage.setItem(`merqato-offline-${op}`, '1');
     } catch {
       return; // storage blocked: skip the note rather than repeat it every time
     }
@@ -603,7 +603,7 @@ function setUp(op: ToolOp) {
   function showOfflineBadge() {
     const badge = $('offline-badge');
     try {
-      if (badge) badge.hidden = !(navigator.serviceWorker?.controller && localStorage.getItem(`fizzdoc-offline-${op}`));
+      if (badge) badge.hidden = !(navigator.serviceWorker?.controller && localStorage.getItem(`merqato-offline-${op}`));
     } catch {
       // storage blocked: no badge
     }

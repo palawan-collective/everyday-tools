@@ -2,8 +2,8 @@
 // filter tabs over the full list. Kept in this browser's storage only; nothing is sent anywhere.
 import { t } from './i18n';
 
-const PINS = 'fizzdoc-pins';
-const RECENT = 'fizzdoc-recent';
+const PINS = 'merqato-pins';
+const RECENT = 'merqato-recent';
 const RECENT_MAX = 8;
 
 const load = (key: string): string[] => {

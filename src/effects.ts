@@ -159,7 +159,7 @@ function setUpShare() {
 export const isAppleMobile = () => /iP(hone|ad|od)/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
 
 /**
- * "Install Fizzdoc": opens the browser's own install prompt where it offers one (Chrome, Edge). iPhone
+ * "Install MerQato Tools": opens the browser's own install prompt where it offers one (Chrome, Edge). iPhone
  * and iPad have no prompt, so there the button opens the Add to Home Screen steps (a native popover).
  */
 function setUpInstall() {

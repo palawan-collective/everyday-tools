@@ -1,4 +1,4 @@
-// Keeps Fizzdoc working with the internet off. The build writes this file to /sw.js with ASSETS filled in.
+// Keeps MerQato Tools working with the internet off. The build writes this file to /sw.js with ASSETS filled in.
 // - Pages: from the network when online, so they are always fresh; from the cache when offline.
 // - theme.js and the hashed files under /assets/ (the code of every tool): kept on the device when this worker installs.
 // - The speech and background model and runtime files (.onnx, .wasm) are never stored here; their tools keep
@@ -6,8 +6,8 @@
 const ASSETS = [/* ASSETS */];
 // The "needs the internet once" message and the home link, per language: { en: { needed, home, link }, hi: … }.
 const OFFLINE = {/* OFFLINE */};
-const SHELL = 'fizzdoc-shell';
-const PAGES = 'fizzdoc-pages';
+const SHELL = 'merqato-shell';
+const PAGES = 'merqato-pages';
 // Responses vary only by Accept-Encoding/Origin, which don't change what a file contains.
 const ANY = { ignoreVary: true };
 
@@ -71,7 +71,7 @@ function offlinePage(url) {
   const first = url.pathname.split('/')[1];
   const lang = first in OFFLINE ? first : 'en';
   const { needed, home, link } = OFFLINE[lang];
-  const html = `<!doctype html><html lang="${lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fizzdoc</title>
+  const html = `<!doctype html><html lang="${lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MerQato Tools</title>
 <style>body{max-width:32rem;margin:20vh auto;padding:0 24px;font:18px/1.6 system-ui,sans-serif;color:#18181b;background:#fafafa}a{color:#4f46e5}@media (prefers-color-scheme:dark){body{color:#f4f4f5;background:#09090b}a{color:#a5b4fc}}</style>
 <p>${needed}</p><p><a href="${link}">${home}</a></p>`;
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });

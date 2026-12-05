@@ -6,7 +6,7 @@ declare module 'ort-webgpu' {
   export * from 'onnxruntime-web';
 }
 
-// gifenc ships without types; these are the parts Fizzdoc uses.
+// gifenc ships without types; these are the parts MerQato Tools uses.
 declare module 'gifenc' {
   type Palette = number[][];
   export function quantize(

@@ -52,9 +52,9 @@ export type ToolOp =
 export type Format = 'pdf' | 'word' | 'excel' | 'powerpoint' | 'image' | 'audio';
 
 export const SITE = {
-  name: 'Fizzdoc',
-  url: 'https://fizzdoc.com',
-  repo: 'https://github.com/kingrishabdugar/fizzdoc',
+  name: 'MerQato Tools',
+  url: 'https://tools.merqato.digital',
+  repo: 'https://github.com/palawan-collective/everyday-tools',
   tagline: 'Private PDF, Word, Excel, PowerPoint and image tools that never upload your files',
 };
 
@@ -84,11 +84,11 @@ export interface Tool {
 const PRIVACY_FAQ: [string, string][] = [
   [
     'Are my files uploaded anywhere?',
-    'No. Fizzdoc does the work inside your browser tab, using open-source engines compiled to WebAssembly and JavaScript. Your file is read from your device, processed locally, and the result is saved straight back to your device. You can check this yourself: open your browser’s developer tools, go to the Network tab, and run a job — no request carries your file.',
+    'No. MerQato Tools does the work inside your browser tab, using open-source engines compiled to WebAssembly and JavaScript. Your file is read from your device, processed locally, and the result is saved straight back to your device. You can check this yourself: open your browser’s developer tools, go to the Network tab, and run a job — no request carries your file.',
   ],
   [
-    'Is Fizzdoc free?',
-    'Yes, and it stays free: no sign-up, no watermark, no daily limit and no premium tier. Fizzdoc is open source under the Apache-2.0 license, so anyone can run their own copy.',
+    'Is MerQato Tools free?',
+    'Yes, and it stays free: no sign-up, no watermark, no daily limit and no premium tier. MerQato Tools is open source under the Apache-2.0 license, so anyone can run their own copy.',
   ],
 ];
 
@@ -101,7 +101,7 @@ const TRANSCRIBE_STEPS = [
 ];
 const TRANSCRIBE_ACCURACY: [string, string] = [
   'How accurate is it?',
-  'Fizzdoc uses Whisper tiny, a small version of OpenAI’s open speech model that runs fully in your browser. Clear English speech comes out well; noisy recordings, strong accents, other languages and mixed speech such as Hindi with English are much rougher, so read the text through before you rely on it.',
+  'MerQato Tools uses Whisper tiny, a small version of OpenAI’s open speech model that runs fully in your browser. Clear English speech comes out well; noisy recordings, strong accents, other languages and mixed speech such as Hindi with English are much rougher, so read the text through before you rely on it.',
 ];
 const TRANSCRIBE_FIRST_RUN: [string, string] = [
   'Why is the first run slower?',
@@ -116,7 +116,7 @@ export const TOOLS: Tool[] = [
     name: 'Merge PDF',
     summary: 'Combine several PDFs into one, in the order you choose.',
     action: 'Merge PDFs',
-    title: 'Merge PDF Free — Combine PDF Files Online, No Upload | Fizzdoc',
+    title: 'Merge PDF Free — Combine PDF Files Online, No Upload | MerQato Tools',
     description:
       'Combine PDF files in your browser. Nothing is uploaded, and form fields and links are kept. Free, no sign-up, open source.',
     h1: 'Merge PDF files without uploading them',
@@ -130,7 +130,7 @@ export const TOOLS: Tool[] = [
       PRIVACY_FAQ[0],
       [
         'Will bookmarks, form fields and links survive?',
-        'Form fields and internal links from every file are kept. Bookmarks from the first file are kept; bookmarks from the other files cannot be combined yet, and Fizzdoc tells you when that happens instead of dropping them silently.',
+        'Form fields and internal links from every file are kept. Bookmarks from the first file are kept; bookmarks from the other files cannot be combined yet, and MerQato Tools tells you when that happens instead of dropping them silently.',
       ],
       [
         'Can I merge password-protected PDFs?',
@@ -138,7 +138,7 @@ export const TOOLS: Tool[] = [
       ],
       [
         'Is there a size limit?',
-        'There is no page limit. The size limit depends on your device’s memory — usually several hundred megabytes in total — and Fizzdoc tells you before starting if a job is too large for your device.',
+        'There is no page limit. The size limit depends on your device’s memory — usually several hundred megabytes in total — and MerQato Tools tells you before starting if a job is too large for your device.',
       ],
       PRIVACY_FAQ[1],
     ],
@@ -150,7 +150,7 @@ export const TOOLS: Tool[] = [
     name: 'Split PDF',
     summary: 'Extract the pages you need into a new PDF.',
     action: 'Extract pages',
-    title: 'Split PDF Free — Separate PDF Pages Online, No Upload | Fizzdoc',
+    title: 'Split PDF Free — Separate PDF Pages Online, No Upload | MerQato Tools',
     description:
       'Extract pages from a PDF in your browser. Pick ranges like 1-3, 8 — your file never leaves your device. Free, no sign-up, open source.',
     h1: 'Split a PDF and extract pages — privately',
@@ -168,7 +168,7 @@ export const TOOLS: Tool[] = [
       ],
       [
         'What happens to bookmarks and form fields?',
-        'Bookmarks are kept. If a bookmark points to a page you did not keep, Fizzdoc warns you. Form fields on removed pages are removed cleanly.',
+        'Bookmarks are kept. If a bookmark points to a page you did not keep, MerQato Tools warns you. Form fields on removed pages are removed cleanly.',
       ],
       PRIVACY_FAQ[1],
     ],
@@ -180,7 +180,7 @@ export const TOOLS: Tool[] = [
     name: 'Rotate PDF',
     summary: 'Turn sideways pages the right way, permanently.',
     action: 'Rotate pages',
-    title: 'Rotate PDF Free — Rotate Pages Permanently, No Upload | Fizzdoc',
+    title: 'Rotate PDF Free — Rotate Pages Permanently, No Upload | MerQato Tools',
     description:
       'Rotate all or selected PDF pages by 90°, 180° or 270° and save the result. Runs in your browser; your file is never uploaded. Free.',
     h1: 'Rotate PDF pages and save them that way',
@@ -194,7 +194,7 @@ export const TOOLS: Tool[] = [
       PRIVACY_FAQ[0],
       [
         'Does rotating reduce quality?',
-        'No. Fizzdoc changes each page’s rotation setting; the page content is not re-rendered or re-compressed.',
+        'No. MerQato Tools changes each page’s rotation setting; the page content is not re-rendered or re-compressed.',
       ],
       ['Can I rotate only some pages?', 'Yes. Enter pages like “2, 5-7”, or leave the field empty to rotate every page.'],
       PRIVACY_FAQ[1],
@@ -207,7 +207,7 @@ export const TOOLS: Tool[] = [
     name: 'Delete PDF Pages',
     summary: 'Remove pages you don’t want to share.',
     action: 'Delete pages',
-    title: 'Delete PDF Pages Free — Remove Pages Online, No Upload | Fizzdoc',
+    title: 'Delete PDF Pages Free — Remove Pages Online, No Upload | MerQato Tools',
     description:
       'Remove unwanted pages from a PDF in your browser. Type the pages to delete; your file never leaves your device. Free and open source.',
     h1: 'Delete pages from a PDF — privately',
@@ -233,7 +233,7 @@ export const TOOLS: Tool[] = [
     name: 'Unlock PDF',
     summary: 'Save a copy without the password you know.',
     action: 'Remove password',
-    title: 'Unlock PDF Free — Remove PDF Password, No Upload | Fizzdoc',
+    title: 'Unlock PDF Free — Remove PDF Password, No Upload | MerQato Tools',
     description:
       'Remove the password from a PDF you are allowed to open. Decryption happens on your device and nothing is uploaded. Free, no sign-up.',
     h1: 'Remove a PDF password — on your device',
@@ -246,8 +246,8 @@ export const TOOLS: Tool[] = [
     faq: [
       PRIVACY_FAQ[0],
       [
-        'Can Fizzdoc crack a password I do not know?',
-        'No. Fizzdoc removes protection only when you know the password, or when the PDF opens without one and only restricts editing or printing. Only unlock files you have the right to modify.',
+        'Can MerQato Tools crack a password I do not know?',
+        'No. MerQato Tools removes protection only when you know the password, or when the PDF opens without one and only restricts editing or printing. Only unlock files you have the right to modify.',
       ],
       [
         'Is my password sent anywhere?',
@@ -263,7 +263,7 @@ export const TOOLS: Tool[] = [
     name: 'Unlock Aadhaar PDF',
     summary: 'Remove the password from your e-Aadhaar PDF, on your device.',
     action: 'Remove password',
-    title: 'Unlock Aadhaar PDF Free — Remove Password, No Upload | Fizzdoc',
+    title: 'Unlock Aadhaar PDF Free — Remove Password, No Upload | MerQato Tools',
     description:
       'Remove the password from your e-Aadhaar PDF for free. Type the password once and get a copy that opens anywhere. Your Aadhaar is never uploaded.',
     h1: 'Remove the password from an e-Aadhaar PDF',
@@ -281,7 +281,7 @@ export const TOOLS: Tool[] = [
       ],
       [
         'Why not just use any online unlocker?',
-        'An Aadhaar card holds your name, photo, address, date of birth and Aadhaar number. Most PDF sites upload the file to their servers to unlock it. Fizzdoc does it inside your browser, so the card never leaves your phone or computer.',
+        'An Aadhaar card holds your name, photo, address, date of birth and Aadhaar number. Most PDF sites upload the file to their servers to unlock it. MerQato Tools does it inside your browser, so the card never leaves your phone or computer.',
       ],
       PRIVACY_FAQ[1],
     ],
@@ -293,7 +293,7 @@ export const TOOLS: Tool[] = [
     name: 'Unlock e-PAN PDF',
     summary: 'Remove the password from your e-PAN card PDF.',
     action: 'Remove password',
-    title: 'Unlock e-PAN PDF Free — Remove PAN Card Password, No Upload | Fizzdoc',
+    title: 'Unlock e-PAN PDF Free — Remove PAN Card Password, No Upload | MerQato Tools',
     description:
       'Remove the password from your e-PAN card PDF for free, so it opens without typing your date of birth. Done in your browser; your PAN is never uploaded.',
     h1: 'Remove the password from an e-PAN card PDF',
@@ -311,7 +311,7 @@ export const TOOLS: Tool[] = [
       ],
       [
         'Is this allowed?',
-        'Yes, for your own PAN. Fizzdoc only removes the password when you type it; it cannot open a PDF whose password you do not know.',
+        'Yes, for your own PAN. MerQato Tools only removes the password when you type it; it cannot open a PDF whose password you do not know.',
       ],
       PRIVACY_FAQ[1],
     ],
@@ -323,7 +323,7 @@ export const TOOLS: Tool[] = [
     name: 'Unlock Bank Statement PDF',
     summary: 'Remove the password from a bank or credit card statement PDF.',
     action: 'Remove password',
-    title: 'Unlock Bank Statement PDF Free — Remove Password, No Upload | Fizzdoc',
+    title: 'Unlock Bank Statement PDF Free — Remove Password, No Upload | MerQato Tools',
     description:
       'Remove the password from a bank or credit card statement PDF for free, to share it for a loan, visa or tax filing. Done in your browser; never uploaded.',
     h1: 'Remove the password from a bank statement PDF',
@@ -341,7 +341,7 @@ export const TOOLS: Tool[] = [
       ],
       [
         'Why unlock it on my device?',
-        'A statement shows your account number, balance and every transaction. Most PDF sites upload the file to unlock it; Fizzdoc does the work in your browser, so it never leaves your device.',
+        'A statement shows your account number, balance and every transaction. Most PDF sites upload the file to unlock it; MerQato Tools does the work in your browser, so it never leaves your device.',
       ],
       PRIVACY_FAQ[1],
     ],
@@ -353,7 +353,7 @@ export const TOOLS: Tool[] = [
     name: 'Unlock ITR PDF',
     summary: 'Remove the password from an ITR-V acknowledgement or Form 16 PDF.',
     action: 'Remove password',
-    title: 'Unlock ITR PDF Free — Remove ITR-V Password, No Upload | Fizzdoc',
+    title: 'Unlock ITR PDF Free — Remove ITR-V Password, No Upload | MerQato Tools',
     description:
       'Remove the password from your ITR-V acknowledgement PDF for free, so it opens without your PAN and birth date. Works in your browser; nothing is uploaded.',
     h1: 'Remove the password from an ITR-V PDF',
@@ -371,7 +371,7 @@ export const TOOLS: Tool[] = [
       ],
       [
         'Does it work for Form 16 or other tax PDFs?',
-        'Yes, for any PDF whose password you know. Fizzdoc cannot guess a password; it only removes one you type.',
+        'Yes, for any PDF whose password you know. MerQato Tools cannot guess a password; it only removes one you type.',
       ],
       PRIVACY_FAQ[1],
     ],
@@ -383,7 +383,7 @@ export const TOOLS: Tool[] = [
     name: 'Protect PDF',
     summary: 'Lock a PDF with a password and AES-256 encryption.',
     action: 'Protect PDF',
-    title: 'Password Protect PDF Free — AES-256, No Upload | Fizzdoc',
+    title: 'Password Protect PDF Free — AES-256, No Upload | MerQato Tools',
     description:
       'Add a password to a PDF with AES-256 encryption, right in your browser. The file and the password never leave your device. Free, no sign-up.',
     h1: 'Password-protect a PDF — on your device',
@@ -393,11 +393,11 @@ export const TOOLS: Tool[] = [
       PRIVACY_FAQ[0],
       [
         'How strong is the protection?',
-        'Fizzdoc uses AES-256, the strongest encryption the PDF standard defines, via the qpdf engine. It opens in every modern PDF reader, including Adobe Acrobat, Chrome, Edge, Firefox and Preview.',
+        'MerQato Tools uses AES-256, the strongest encryption the PDF standard defines, via the qpdf engine. It opens in every modern PDF reader, including Adobe Acrobat, Chrome, Edge, Firefox and Preview.',
       ],
       [
         'What if I forget the password?',
-        'It cannot be recovered — not by Fizzdoc, not by anyone. Keep the password somewhere safe, such as a password manager.',
+        'It cannot be recovered — not by MerQato Tools, not by anyone. Keep the password somewhere safe, such as a password manager.',
       ],
       PRIVACY_FAQ[1],
     ],
@@ -409,7 +409,7 @@ export const TOOLS: Tool[] = [
     name: 'Remove PDF Metadata',
     summary: 'Strip author, title, software and XMP details.',
     action: 'Remove metadata',
-    title: 'Remove PDF Metadata Free — Author, Title, XMP, No Upload | Fizzdoc',
+    title: 'Remove PDF Metadata Free — Author, Title, XMP, No Upload | MerQato Tools',
     description:
       'Delete hidden PDF metadata such as author, title, creator app and XMP data before you share a file. Runs in your browser; nothing is uploaded. Free.',
     h1: 'Remove hidden metadata from a PDF',
@@ -431,7 +431,7 @@ export const TOOLS: Tool[] = [
     name: 'JPG to PDF',
     summary: 'Turn photos and scans into one PDF.',
     action: 'Create PDF',
-    title: 'JPG to PDF Free — Convert Photos to PDF, No Upload | Fizzdoc',
+    title: 'JPG to PDF Free — Convert Photos to PDF, No Upload | MerQato Tools',
     description:
       'Convert JPG, PNG, WebP and other images to a single PDF in your browser. Photos never leave your device. Free, no watermark, no sign-up.',
     h1: 'Convert JPG and PNG images to PDF — privately',
@@ -458,7 +458,7 @@ export const TOOLS: Tool[] = [
     name: 'PDF to JPG',
     summary: 'Save every page as a sharp JPG image.',
     action: 'Convert to JPG',
-    title: 'PDF to JPG Free — High-Quality Images, No Upload | Fizzdoc',
+    title: 'PDF to JPG Free — High-Quality Images, No Upload | MerQato Tools',
     description:
       'Convert each page of a PDF to a high-quality JPG image in your browser. Nothing is uploaded. Many pages download as one ZIP. Free.',
     h1: 'Convert PDF pages to JPG images — privately',
@@ -484,7 +484,7 @@ export const TOOLS: Tool[] = [
     name: 'Cut & Split Audio',
     summary: 'Trim an MP3 or M4A, or cut it into parts. Listen before you save.',
     action: 'Save audio',
-    title: 'Cut MP3 & Split Audio Free — Trim Online, No Upload | Fizzdoc',
+    title: 'Cut MP3 & Split Audio Free — Trim Online, No Upload | MerQato Tools',
     description:
       'Trim an MP3 or M4A, or split it into parts at exact times. See the waveform, listen to each part, then save. No re-encoding, no upload. Free.',
     h1: 'Cut, trim and split audio in your browser',
@@ -498,7 +498,7 @@ export const TOOLS: Tool[] = [
       PRIVACY_FAQ[0],
       [
         'Will cutting lower the sound quality?',
-        'No. Fizzdoc cuts between the small blocks the audio is already stored in, so nothing is re-encoded and each part sounds exactly like the original. Cuts land within a few hundredths of a second of the time you choose.',
+        'No. MerQato Tools cuts between the small blocks the audio is already stored in, so nothing is re-encoded and each part sounds exactly like the original. Cuts land within a few hundredths of a second of the time you choose.',
       ],
       [
         'Which audio formats work?',
@@ -515,7 +515,7 @@ export const TOOLS: Tool[] = [
     name: 'Merge Audio',
     summary: 'Join MP3 or M4A files into one, in the order you choose.',
     action: 'Merge audio',
-    title: 'Merge MP3 & M4A Free — Join Audio Online, No Upload | Fizzdoc',
+    title: 'Merge MP3 & M4A Free — Join Audio Online, No Upload | MerQato Tools',
     description:
       'Join MP3 or M4A files into one track in the order you choose, then listen before you download. No re-encoding, no upload, no sign-up. Free.',
     h1: 'Merge audio files into one',
@@ -533,7 +533,7 @@ export const TOOLS: Tool[] = [
       ],
       [
         'Why does it say my files use different audio settings?',
-        'Files recorded at different sample rates (for example 44.1 kHz and 48 kHz) cannot be joined without re-encoding, which Fizzdoc does not do yet. Files from the same phone, app or album almost always match.',
+        'Files recorded at different sample rates (for example 44.1 kHz and 48 kHz) cannot be joined without re-encoding, which MerQato Tools does not do yet. Files from the same phone, app or album almost always match.',
       ],
       PRIVACY_FAQ[1],
     ],
@@ -546,7 +546,7 @@ export const TOOLS: Tool[] = [
     name: 'Audio to Text',
     summary: 'Turn speech in an audio or video file into text or subtitles.',
     action: 'Transcribe',
-    title: 'Audio to Text Free — Transcribe on Your Device, No Upload | Fizzdoc',
+    title: 'Audio to Text Free — Transcribe on Your Device, No Upload | MerQato Tools',
     description:
       'Turn speech in MP3, M4A, WAV or video files into text or SRT subtitles for free. Whisper runs in your browser, so the recording is never uploaded.',
     h1: 'Convert audio to text',
@@ -562,7 +562,7 @@ export const TOOLS: Tool[] = [
     name: 'MP3 to Text',
     summary: 'Transcribe an MP3 recording into text.',
     action: 'Transcribe MP3',
-    title: 'MP3 to Text Free — Transcribe MP3 Audio, No Upload | Fizzdoc',
+    title: 'MP3 to Text Free — Transcribe MP3 Audio, No Upload | MerQato Tools',
     description:
       'Convert MP3 audio to text for free: voice notes, podcasts, lectures and calls. Transcribed by Whisper in your browser, never uploaded. TXT or SRT.',
     h1: 'Convert MP3 to text',
@@ -583,11 +583,11 @@ export const TOOLS: Tool[] = [
     name: 'Video to Text',
     summary: 'Transcribe the speech in an MP4 or WebM video into text.',
     action: 'Transcribe video',
-    title: 'Video to Text Free — Transcribe MP4 Speech, No Upload | Fizzdoc',
+    title: 'Video to Text Free — Transcribe MP4 Speech, No Upload | MerQato Tools',
     description:
       'Turn speech in an MP4, MOV or WebM video into text or subtitles for free. Whisper reads the sound track in your browser; the video is never uploaded.',
     h1: 'Convert video to text',
-    lede: 'Get a transcript of a lecture, a meeting recording, a reel or a video you downloaded. Fizzdoc reads the video’s sound track and transcribes it on your device.',
+    lede: 'Get a transcript of a lecture, a meeting recording, a reel or a video you downloaded. MerQato Tools reads the video’s sound track and transcribes it on your device.',
     steps: TRANSCRIBE_STEPS,
     faq: [
       PRIVACY_FAQ[0],
@@ -604,11 +604,11 @@ export const TOOLS: Tool[] = [
     name: 'Subtitle Generator',
     summary: 'Create SRT or VTT subtitles from a video or audio file.',
     action: 'Create subtitles',
-    title: 'Subtitle Generator Free — Video to SRT Captions, No Upload | Fizzdoc',
+    title: 'Subtitle Generator Free — Video to SRT Captions, No Upload | MerQato Tools',
     description:
       'Create SRT or VTT subtitles from any video or audio for free. Timed captions are made by Whisper in your browser, and the video is never uploaded.',
     h1: 'Generate subtitles from a video',
-    lede: 'Make timed captions for a video in one go: Fizzdoc listens to the sound track and writes an SRT or VTT file for YouTube, VLC, Premiere, CapCut or any video player.',
+    lede: 'Make timed captions for a video in one go: MerQato Tools listens to the sound track and writes an SRT or VTT file for YouTube, VLC, Premiere, CapCut or any video player.',
     steps: [
       'Choose a video or audio file (MP4, MOV, WebM, MP3, M4A or WAV).',
       'Pick the spoken language, or leave it on auto-detect, and choose SRT or VTT.',
@@ -629,7 +629,7 @@ const PDF_IN = { accept: 'application/pdf,.pdf' };
 const IMAGES_IN = { accept: 'image/*', multiple: true };
 const SAVE_AS_PDF: [string, string] = [
   'Why does a print window open?',
-  'Your browser has a built-in PDF writer that handles every language and font perfectly. Fizzdoc prepares the document and hands it to that writer: choose “Save as PDF” as the destination and click Save. Nothing is printed or sent anywhere.',
+  'Your browser has a built-in PDF writer that handles every language and font perfectly. MerQato Tools prepares the document and hands it to that writer: choose “Save as PDF” as the destination and click Save. Nothing is printed or sent anywhere.',
 ];
 
 TOOLS.push(
@@ -640,17 +640,17 @@ TOOLS.push(
     name: 'Compress PDF',
     summary: 'Shrink a PDF by optimizing its images. Text stays sharp.',
     action: 'Compress PDF',
-    title: 'Compress PDF Free — Reduce PDF Size, No Upload | Fizzdoc',
+    title: 'Compress PDF Free — Reduce PDF Size, No Upload | MerQato Tools',
     description:
       'Reduce PDF file size in your browser by recompressing oversized images. Text stays selectable and sharp. Nothing is uploaded; free and open source.',
     h1: 'Compress a PDF — without uploading it',
-    lede: 'Make a PDF small enough to email or upload to a portal. Fizzdoc recompresses oversized photos and scans and leaves text and vector graphics untouched.',
+    lede: 'Make a PDF small enough to email or upload to a portal. MerQato Tools recompresses oversized photos and scans and leaves text and vector graphics untouched.',
     steps: ['Add one PDF file.', 'Choose how much to compress: Light, Balanced, Strong or Extreme.', 'Click “Compress PDF” and download the smaller file.'],
     faq: [
       PRIVACY_FAQ[0],
       [
         'How much smaller will my PDF get?',
-        'PDFs made from scans and photos often shrink by 40–80%. Text-only PDFs are usually already compact; if Fizzdoc cannot make a file smaller, it tells you and keeps the original.',
+        'PDFs made from scans and photos often shrink by 40–80%. Text-only PDFs are usually already compact; if MerQato Tools cannot make a file smaller, it tells you and keeps the original.',
       ],
       ['Will text become blurry?', 'No. Only embedded pictures are recompressed. Text, fonts and vector drawings are copied exactly, so text stays sharp and selectable.'],
       PRIVACY_FAQ[1],
@@ -663,7 +663,7 @@ TOOLS.push(
     name: 'Edit PDF',
     summary: 'Change existing text, add text and white-out, right on the page.',
     action: 'Save PDF',
-    title: 'Edit PDF Free — Change Text in the Same Font, No Upload | Fizzdoc',
+    title: 'Edit PDF Free — Change Text in the Same Font, No Upload | MerQato Tools',
     description:
       'Edit PDF text in its own font: click any line to change it, add text or white-out, right in your browser. Nothing is uploaded. Free, no sign-up.',
     h1: 'Edit PDF text directly on the page',
@@ -677,7 +677,7 @@ TOOLS.push(
       PRIVACY_FAQ[0],
       [
         'How do I edit text in a PDF without changing the font?',
-        'Click the line and type. In most PDFs, Fizzdoc rewrites the line inside the PDF with its own font, size and colour, as long as that font already has every letter you type. If one is missing, that line uses the closest standard font (sans-serif, serif or monospace) at the same size and position.',
+        'Click the line and type. In most PDFs, MerQato Tools rewrites the line inside the PDF with its own font, size and colour, as long as that font already has every letter you type. If one is missing, that line uses the closest standard font (sans-serif, serif or monospace) at the same size and position.',
       ],
       [
         'Is the original text removed?',
@@ -693,7 +693,7 @@ TOOLS.push(
     name: 'Redact PDF',
     summary: 'Black out text, signatures or photos so they’re gone for good.',
     action: 'Save redacted PDF',
-    title: 'Redact PDF Free — Black Out Text for Good, No Upload | Fizzdoc',
+    title: 'Redact PDF Free — Black Out Text for Good, No Upload | MerQato Tools',
     description:
       'Black out names, numbers, signatures or photos in a PDF and save a copy where they are really gone. Runs in your browser; nothing is uploaded. Free.',
     h1: 'Redact a PDF: black out anything, for good',
@@ -707,7 +707,7 @@ TOOLS.push(
       PRIVACY_FAQ[0],
       [
         'Is the redacted text really gone?',
-        'Yes. Fizzdoc redraws every page as an image with your black marks burned in and builds a new PDF from those images. The original fonts and document metadata are not copied, and text under a mark is never added back, so it can’t be selected, searched or recovered.',
+        'Yes. MerQato Tools redraws every page as an image with your black marks burned in and builds a new PDF from those images. The original fonts and document metadata are not copied, and text under a mark is never added back, so it can’t be selected, searched or recovered.',
       ],
       [
         'Can I still search or copy the rest of the text?',
@@ -723,7 +723,7 @@ TOOLS.push(
     name: 'PDF to Scanned PDF',
     summary: 'Turn every page into an image, like a scanned document.',
     action: 'Make scanned PDF',
-    title: 'PDF to Scanned PDF Free — Make It Look Scanned, No Upload | Fizzdoc',
+    title: 'PDF to Scanned PDF Free — Make It Look Scanned, No Upload | MerQato Tools',
     description:
       'Turn a PDF into an image-only scanned PDF: in colour, black and white, or with a real scanner look. Runs in your browser; nothing is uploaded. Free.',
     h1: 'Convert a PDF into a scanned PDF',
@@ -753,7 +753,7 @@ TOOLS.push(
     name: 'OCR PDF',
     summary: 'Make a scanned PDF searchable and copyable.',
     action: 'Recognize text',
-    title: 'OCR PDF Free — Make Scanned PDFs Searchable, No Upload | Fizzdoc',
+    title: 'OCR PDF Free — Make Scanned PDFs Searchable, No Upload | MerQato Tools',
     description:
       'Turn scanned PDFs into searchable, copyable documents with English OCR that runs in your browser. Free; pages keep their quality and nothing is uploaded.',
     h1: 'Make a scanned PDF searchable with OCR',
@@ -777,7 +777,7 @@ TOOLS.push(
     name: 'PDF to Word',
     summary: 'Turn PDF text into an editable .docx.',
     action: 'Convert to Word',
-    title: 'PDF to Word Free — Editable DOCX Converter, No Upload | Fizzdoc',
+    title: 'PDF to Word Free — Editable DOCX Converter, No Upload | MerQato Tools',
     description:
       'Convert a PDF to an editable Word document in your browser. Headings, paragraphs and page breaks are kept. Nothing is uploaded. Free, no sign-up.',
     h1: 'Convert PDF to an editable Word document',
@@ -787,7 +787,7 @@ TOOLS.push(
       PRIVACY_FAQ[0],
       [
         'Will the layout look exactly like the PDF?',
-        'Fizzdoc rebuilds the text flow — headings, paragraphs, bold and italic, and page breaks — so the document is easy to edit. Complex layouts with columns, tables and images are simplified.',
+        'MerQato Tools rebuilds the text flow — headings, paragraphs, bold and italic, and page breaks — so the document is easy to edit. Complex layouts with columns, tables and images are simplified.',
       ],
       ['What about scanned PDFs?', 'Scanned pages are pictures, not text. Run OCR PDF first, then convert the result to Word.'],
       PRIVACY_FAQ[1],
@@ -800,7 +800,7 @@ TOOLS.push(
     name: 'PDF to PowerPoint',
     summary: 'Turn each PDF page into a slide.',
     action: 'Convert to PowerPoint',
-    title: 'PDF to PowerPoint Free — PDF to PPTX, No Upload | Fizzdoc',
+    title: 'PDF to PowerPoint Free — PDF to PPTX, No Upload | MerQato Tools',
     description:
       'Convert a PDF into a PowerPoint presentation with one sharp slide per page, right in your browser. Nothing is uploaded. Free and open source.',
     h1: 'Convert a PDF to a PowerPoint presentation',
@@ -822,7 +822,7 @@ TOOLS.push(
     name: 'PDF to Text',
     summary: 'Extract all text from a PDF as a .txt file.',
     action: 'Extract text',
-    title: 'PDF to Text Free — Extract Text from PDF, No Upload | Fizzdoc',
+    title: 'PDF to Text Free — Extract Text from PDF, No Upload | MerQato Tools',
     description:
       'Extract the text from a PDF into a plain .txt file in your browser, in the right reading order. Nothing is uploaded. Free, no sign-up, open source.',
     h1: 'Extract text from a PDF',
@@ -842,7 +842,7 @@ TOOLS.push(
     name: 'PDF to Markdown',
     summary: 'Convert a PDF to clean Markdown with headings and lists.',
     action: 'Convert to Markdown',
-    title: 'PDF to Markdown Free — For Docs, Notes & AI, No Upload | Fizzdoc',
+    title: 'PDF to Markdown Free — For Docs, Notes & AI, No Upload | MerQato Tools',
     description:
       'Convert a PDF to Markdown with headings and lists detected, ready for docs, notes or AI tools. Runs in your browser; nothing is uploaded. Free.',
     h1: 'Convert a PDF to Markdown',
@@ -862,7 +862,7 @@ TOOLS.push(
     name: 'Text to PDF',
     summary: 'Turn a .txt file into a clean PDF.',
     action: 'Create PDF',
-    title: 'Text to PDF Free — TXT to PDF in Any Language, No Upload | Fizzdoc',
+    title: 'Text to PDF Free — TXT to PDF in Any Language, No Upload | MerQato Tools',
     description:
       'Convert a plain text file to a clean, readable PDF in your browser. Supports every language, including Hindi and other scripts. Free; nothing is uploaded.',
     h1: 'Convert a text file to PDF',
@@ -878,7 +878,7 @@ TOOLS.push(
     name: 'Markdown to PDF',
     summary: 'Render a .md file as a formatted PDF.',
     action: 'Create PDF',
-    title: 'Markdown to PDF Free — MD to PDF Converter, No Upload | Fizzdoc',
+    title: 'Markdown to PDF Free — MD to PDF Converter, No Upload | MerQato Tools',
     description:
       'Convert Markdown to a formatted PDF with headings, lists, tables and code blocks, right in your browser. Nothing is uploaded. Free and open source.',
     h1: 'Convert Markdown to PDF',
@@ -899,7 +899,7 @@ TOOLS.push(
     name: 'Open Any File',
     summary: 'Look at a PDF, Word, Excel, image or text file right in your browser.',
     action: 'Open',
-    title: 'Free File Viewer — Open PDF, Word, Excel Online, No Upload | Fizzdoc',
+    title: 'Free File Viewer — Open PDF, Word, Excel Online, No Upload | MerQato Tools',
     description:
       'Open and read a PDF, Word document, Excel sheet, CSV, image, text or Markdown file for free in your browser. No upload, no sign-up, no app to install.',
     h1: 'Open any file in your browser',
@@ -925,7 +925,7 @@ TOOLS.push(
     name: 'Notepad',
     summary: 'Write notes in plain text or Markdown with a live preview, saved in your browser.',
     action: 'Save as PDF',
-    title: 'Free Online Notepad with Markdown Preview, No Sign-up | Fizzdoc',
+    title: 'Free Online Notepad with Markdown Preview, No Sign-up | MerQato Tools',
     description:
       'A free online notepad: write plain text or Markdown, see the preview as you type, and save as PDF, HTML or .md. Notes stay in your browser. No sign-up.',
     h1: 'Online notepad with Markdown preview',
@@ -963,7 +963,7 @@ TOOLS.push(
     name: 'Word to PDF',
     summary: 'Convert a .docx to PDF, all languages supported.',
     action: 'Convert to PDF',
-    title: 'Word to PDF Free — DOCX to PDF Converter, No Upload | Fizzdoc',
+    title: 'Word to PDF Free — DOCX to PDF Converter, No Upload | MerQato Tools',
     description:
       'Convert a Word document to PDF in your browser, keeping headings, lists, tables and images. Works with Google Docs downloads. Free; nothing is uploaded.',
     h1: 'Convert a Word document to PDF',
@@ -986,7 +986,7 @@ TOOLS.push(
     name: 'Word to HTML',
     summary: 'Convert a .docx to a standalone HTML file.',
     action: 'Convert to HTML',
-    title: 'Word to HTML Free — DOCX to HTML, No Upload | Fizzdoc',
+    title: 'Word to HTML Free — DOCX to HTML, No Upload | MerQato Tools',
     description:
       'Convert a Word document to a standalone HTML file in your browser, keeping its styles, tables, links and images. Nothing is uploaded. Free.',
     h1: 'Convert a Word document to HTML',
@@ -1007,7 +1007,7 @@ TOOLS.push(
     name: 'Word to Markdown',
     summary: 'Convert a .docx to Markdown with headings, lists and tables.',
     action: 'Convert to Markdown',
-    title: 'Word to Markdown Free — DOCX to MD, No Upload | Fizzdoc',
+    title: 'Word to Markdown Free — DOCX to MD, No Upload | MerQato Tools',
     description:
       'Convert a Word document to Markdown in your browser. Keep headings, lists, tables, links and image descriptions; nothing is uploaded. Free and open source.',
     h1: 'Convert a Word document to Markdown',
@@ -1028,7 +1028,7 @@ TOOLS.push(
     name: 'Excel to PDF',
     summary: 'Print every sheet of an Excel workbook to PDF.',
     action: 'Convert to PDF',
-    title: 'Excel to PDF Free — XLSX to PDF, No Upload | Fizzdoc',
+    title: 'Excel to PDF Free — XLSX to PDF, No Upload | MerQato Tools',
     description:
       'Convert every sheet in an Excel workbook to a printable PDF in your browser. Each sheet gets its own page; nothing is uploaded. Free.',
     h1: 'Convert Excel to PDF',
@@ -1044,7 +1044,7 @@ TOOLS.push(
     name: 'Excel to CSV',
     summary: 'Export every sheet of an .xlsx to CSV.',
     action: 'Convert to CSV',
-    title: 'Excel to CSV Free — XLSX to CSV Converter, No Upload | Fizzdoc',
+    title: 'Excel to CSV Free — XLSX to CSV Converter, No Upload | MerQato Tools',
     description:
       'Convert Excel spreadsheets to CSV for free in your browser. Every sheet is exported, dates become ISO dates, and nothing is uploaded. Works with Google Sheets.',
     h1: 'Convert Excel to CSV',
@@ -1064,7 +1064,7 @@ TOOLS.push(
     name: 'CSV to Excel',
     summary: 'Turn a .csv into a proper .xlsx workbook.',
     action: 'Convert to Excel',
-    title: 'CSV to Excel Free — CSV to XLSX Converter, No Upload | Fizzdoc',
+    title: 'CSV to Excel Free — CSV to XLSX Converter, No Upload | MerQato Tools',
     description:
       'Convert a CSV file to an Excel .xlsx workbook in your browser. Numbers stay numbers, leading zeros are kept, and nothing is uploaded. Free.',
     h1: 'Convert CSV to Excel',
@@ -1084,7 +1084,7 @@ TOOLS.push(
     name: 'Excel to JSON',
     summary: 'Turn spreadsheet rows into clean JSON objects.',
     action: 'Convert to JSON',
-    title: 'Excel to JSON Free — XLSX to JSON Converter, No Upload | Fizzdoc',
+    title: 'Excel to JSON Free — XLSX to JSON Converter, No Upload | MerQato Tools',
     description:
       'Convert Excel or Google Sheets to structured JSON for free in your browser. Each row becomes an object keyed by the header row. Nothing is uploaded.',
     h1: 'Convert Excel to JSON',
@@ -1111,7 +1111,7 @@ TOOLS.push(
     name: 'JSON to Excel',
     summary: 'Turn JSON into a spreadsheet with a header row.',
     action: 'Convert to Excel',
-    title: 'JSON to Excel Free — JSON to XLSX Converter, No Upload | Fizzdoc',
+    title: 'JSON to Excel Free — JSON to XLSX Converter, No Upload | MerQato Tools',
     description:
       'Convert JSON to an Excel .xlsx file for free in your browser. Objects become rows, keys become column headers and nested fields are flattened. No upload.',
     h1: 'Convert JSON to Excel',
@@ -1138,7 +1138,7 @@ TOOLS.push(
     name: 'Mermaid to Image',
     summary: 'Turn Mermaid diagram code into a PNG or SVG.',
     action: 'Create image',
-    title: 'Mermaid to PNG & SVG Free — Diagram to Image, No Upload | Fizzdoc',
+    title: 'Mermaid to PNG & SVG Free — Diagram to Image, No Upload | MerQato Tools',
     description:
       'Turn Mermaid code into a sharp PNG or SVG for free, right in your browser: flowcharts, sequence, class and Gantt diagrams. Nothing is uploaded.',
     h1: 'Convert Mermaid to PNG or SVG',
@@ -1169,7 +1169,7 @@ TOOLS.push(
     name: 'Mermaid to PNG',
     summary: 'Save a Mermaid diagram as a sharp PNG image.',
     action: 'Create PNG',
-    title: 'Mermaid to PNG Free — Export Diagram as Image, No Upload | Fizzdoc',
+    title: 'Mermaid to PNG Free — Export Diagram as Image, No Upload | MerQato Tools',
     description:
       'Convert Mermaid code to a sharp PNG for free in your browser, up to 4× for slides and print, with an optional transparent background. No upload.',
     h1: 'Convert Mermaid to PNG',
@@ -1195,7 +1195,7 @@ TOOLS.push(
     name: 'Mermaid to SVG',
     summary: 'Save a Mermaid diagram as a scalable SVG.',
     action: 'Create SVG',
-    title: 'Mermaid to SVG Free — Scalable Diagram Export, No Upload | Fizzdoc',
+    title: 'Mermaid to SVG Free — Scalable Diagram Export, No Upload | MerQato Tools',
     description:
       'Convert Mermaid code to a clean SVG for free in your browser. Sharp at any size and ready for websites, Figma and docs. Nothing is uploaded.',
     h1: 'Convert Mermaid to SVG',
@@ -1221,7 +1221,7 @@ TOOLS.push(
     name: 'Compress Image',
     summary: 'Make JPG, PNG and WebP images smaller.',
     action: 'Compress images',
-    title: 'Compress Image Free — Reduce Size, Keep Quality, No Upload | Fizzdoc',
+    title: 'Compress Image Free — Reduce Size, Keep Quality, No Upload | MerQato Tools',
     description:
       'Reduce image file size in your browser — JPG, PNG, WebP and more, in bulk. Choose the quality or keep it lossless. Free; photos are never uploaded.',
     h1: 'Compress images without uploading them',
@@ -1248,10 +1248,10 @@ TOOLS.push(
       name: `Compress Image to ${kb} KB`,
       summary: `Get a photo or signature under ${kb} KB for an online form.`,
       action: 'Compress images',
-      title: `Compress Image to ${kb} KB Free — For Forms, No Upload | Fizzdoc`,
+      title: `Compress Image to ${kb} KB Free — For Forms, No Upload | MerQato Tools`,
       description: `Make a JPG, PNG or WebP photo smaller than ${kb} KB for exam, job and government forms, keeping it as sharp as possible. Free; nothing is uploaded.`,
       h1: `Compress an image to under ${kb} KB`,
-      lede: `Forms often want a photo or signature under ${kb} KB. Fizzdoc keeps the picture as large and sharp as it can, lowers the JPG quality only as far as needed, and never uploads your photo.`,
+      lede: `Forms often want a photo or signature under ${kb} KB. MerQato Tools keeps the picture as large and sharp as it can, lowers the JPG quality only as far as needed, and never uploads your photo.`,
       steps: [
         'Add one or more images (JPG, PNG, WebP or a phone photo).',
         `Check the limit (${kb} KB is filled in; change it if your form asks for a different size).`,
@@ -1280,7 +1280,7 @@ TOOLS.push(
     name: 'Resize Image',
     summary: 'Make images larger or smaller, by pixels or percent.',
     action: 'Resize images',
-    title: 'Resize Image Free — Change Photo Size in Pixels, No Upload | Fizzdoc',
+    title: 'Resize Image Free — Change Photo Size in Pixels, No Upload | MerQato Tools',
     description:
       'Resize images to exact pixels or a percentage — smaller or larger — in your browser, in bulk. Keep the aspect ratio or not. Free; nothing is uploaded.',
     h1: 'Resize images — bigger or smaller',
@@ -1304,7 +1304,7 @@ TOOLS.push(
     name: 'Convert Image',
     summary: 'Convert between JPG, PNG and WebP.',
     action: 'Convert images',
-    title: 'Convert Image Free — JPG, PNG, WebP Converter, No Upload | Fizzdoc',
+    title: 'Convert Image Free — JPG, PNG, WebP Converter, No Upload | MerQato Tools',
     description:
       'Convert images between JPG, PNG and WebP for free in your browser. Works with GIF, BMP, AVIF and iPhone photos your browser can open. Nothing is uploaded.',
     h1: 'Convert images to JPG, PNG or WebP',
@@ -1321,7 +1321,7 @@ TOOLS.push(
     name: 'Image to Text (OCR)',
     summary: 'Select and copy text from any photo or screenshot.',
     action: 'Recognize text',
-    title: 'Image to Text Free — Copy Text from Photos (OCR), No Upload | Fizzdoc',
+    title: 'Image to Text Free — Copy Text from Photos (OCR), No Upload | MerQato Tools',
     description:
       'Extract text from photos and screenshots for free with English OCR in your browser, then select and copy it on the image, like Live Text. Nothing is uploaded.',
     h1: 'Copy text from any image',
@@ -1342,7 +1342,7 @@ TOOLS.push(
     name: 'Remove Background',
     summary: 'Cut out a person, product or pet and put anything behind it.',
     action: 'Download image',
-    title: 'Remove Background Free — Full Size, No Upload, No Watermark | Fizzdoc',
+    title: 'Remove Background Free — Full Size, No Upload, No Watermark | MerQato Tools',
     description:
       'Remove a photo background free, on your device: clear PNG, white, any colour or blur, at full resolution with no watermark. Your photo is never uploaded.',
     h1: 'Remove the background from any photo',
@@ -1356,7 +1356,7 @@ TOOLS.push(
       PRIVACY_FAQ[0],
       [
         'Will my picture lose quality?',
-        'No. The cut-out keeps your photo’s full resolution, with no size cap from Fizzdoc. Hair and fur edges are cleaned up at full size, so they look natural on any new background. You can also save a smaller copy.',
+        'No. The cut-out keeps your photo’s full resolution, with no size cap from MerQato Tools. Hair and fur edges are cleaned up at full size, so they look natural on any new background. You can also save a smaller copy.',
       ],
       [
         'How does it work without uploading?',
@@ -1377,7 +1377,7 @@ TOOLS.push(
     name: 'Remove Video Background',
     summary: 'Cut a person out of a video and put a colour, blur or photo behind. Sound included.',
     action: 'Download video',
-    title: 'Remove Video Background Free — No Green Screen, No Upload | Fizzdoc',
+    title: 'Remove Video Background Free — No Green Screen, No Upload | MerQato Tools',
     description:
       'Remove or change a video’s background for free, without a green screen: put a colour, a blur or a photo behind. Sound is kept and nothing is uploaded.',
     h1: 'Remove the background from a video',
@@ -1391,7 +1391,7 @@ TOOLS.push(
       PRIVACY_FAQ[0],
       [
         'How long does it take?',
-        'Every frame is processed on your own device, so it depends on its speed. A recent laptop or phone with a graphics chip is fastest; older phones can take about a minute for a few seconds of video. Fizzdoc shows an estimate before you start.',
+        'Every frame is processed on your own device, so it depends on its speed. A recent laptop or phone with a graphics chip is fastest; older phones can take about a minute for a few seconds of video. MerQato Tools shows an estimate before you start.',
       ],
       [
         'Can I use the cut-out in a video editor?',
@@ -1408,7 +1408,7 @@ TOOLS.push(
     name: 'Remove GIF Background',
     summary: 'Make an animated GIF’s background clear or a new colour, frame by frame.',
     action: 'Download GIF',
-    title: 'Remove GIF Background Free — Transparent Animated GIF | Fizzdoc',
+    title: 'Remove GIF Background Free — Transparent Animated GIF | MerQato Tools',
     description:
       'Remove the background from an animated GIF for free: every frame is cut out on your device and saved as a clear or recoloured GIF. Nothing is uploaded.',
     h1: 'Remove the background from a GIF',
@@ -1432,7 +1432,7 @@ TOOLS.push(
     name: 'White Background',
     summary: 'Put a clean white background behind any photo, in one step.',
     action: 'Download image',
-    title: 'Make Background White Free — Photo on White, No Upload | Fizzdoc',
+    title: 'Make Background White Free — Photo on White, No Upload | MerQato Tools',
     description:
       'Make a photo background white for free, right on your device, for shop listings, profiles and forms. Full resolution, no watermark, nothing uploaded.',
     h1: 'Make a photo’s background white',
@@ -1447,7 +1447,7 @@ TOOLS.push(
       ['Is the white pure white?', 'Yes. The background is filled with pure white (#FFFFFF), which most shops and forms ask for. The edges of hair and fur are cleaned so they blend into the white.'],
       [
         'Can I use it for a passport or ID photo?',
-        'It gives a plain white background, but every country has its own rules for size, lighting and pose. Check them before printing; Fizzdoc doesn’t promise official approval.',
+        'It gives a plain white background, but every country has its own rules for size, lighting and pose. Check them before printing; MerQato Tools doesn’t promise official approval.',
       ],
       ['Can I pick another colour instead?', 'Yes. Under Background you can switch to any colour, a blur of the original, your own photo, or no background at all for a clear PNG.'],
       PRIVACY_FAQ[1],
@@ -1462,7 +1462,7 @@ TOOLS.push(
     name: 'Blur Background',
     summary: 'Keep the subject sharp and soften everything behind it, like portrait mode.',
     action: 'Download image',
-    title: 'Blur Photo Background Free — Full Size, No Upload | Fizzdoc',
+    title: 'Blur Photo Background Free — Full Size, No Upload | MerQato Tools',
     description:
       'Blur the background of a photo for free and keep the person or product sharp. Runs on your device at full resolution, with no watermark and no upload.',
     h1: 'Blur the background of a photo',
@@ -1492,7 +1492,7 @@ TOOLS.push(
     name: 'WhatsApp Sticker Maker',
     summary: 'Turn any photo into a sticker: background removed, white outline, ready for WhatsApp.',
     action: 'Download sticker',
-    title: 'WhatsApp Sticker Maker Free — From Any Photo, No Upload | Fizzdoc',
+    title: 'WhatsApp Sticker Maker Free — From Any Photo, No Upload | MerQato Tools',
     description:
       'Make a WhatsApp sticker from any photo for free: the background is removed on your device and you get a 512×512 WebP with a white outline. No upload.',
     h1: 'Make a WhatsApp sticker from any photo',
@@ -1510,7 +1510,7 @@ TOOLS.push(
       ],
       [
         'Is this made by WhatsApp?',
-        'No. Fizzdoc is an independent, free tool and is not affiliated with WhatsApp or Meta. WhatsApp is a trademark of its owner; the name is used here only to say what the stickers are for.',
+        'No. MerQato Tools is an independent, free tool and is not affiliated with WhatsApp or Meta. WhatsApp is a trademark of its owner; the name is used here only to say what the stickers are for.',
       ],
       PRIVACY_FAQ[1],
     ],
@@ -1525,7 +1525,7 @@ TOOLS.push(
     summary: 'Make 35×45 mm or 2×2 in passport photos with white background and print sheet.',
     action: 'Download photo',
     input: { accept: 'image/*' },
-    title: 'Free Passport Size Photo Maker — 35x45, 2x2, No Upload | Fizzdoc',
+    title: 'Free Passport Size Photo Maker — 35x45, 2x2, No Upload | MerQato Tools',
     description:
       'Make a free passport, visa or ID photo in your browser: 35x45 mm India/UK/Schengen, 2x2 in US/OCI, white background, 300 DPI print sheet and KB cap. No upload.',
     h1: 'Make a passport or ID photo without uploading it',
@@ -1559,7 +1559,7 @@ TOOLS.push(
     name: 'Collage Maker',
     summary: 'Put 2 to 9 photos in one picture, with a gap, round corners and text.',
     action: 'Download collage',
-    title: 'Free Photo Collage Maker — No Upload, No Watermark | Fizzdoc',
+    title: 'Free Photo Collage Maker — No Upload, No Watermark | MerQato Tools',
     description:
       'Make a photo collage free in your browser: pick a layout for 2 to 9 photos, set the gap, corners and size, add text. No upload, no sign-up, no watermark.',
     h1: 'Make a photo collage without uploading your photos',
@@ -1594,7 +1594,7 @@ TOOLS.push(
     name: 'QR Code Generator',
     summary: 'Make a styled QR code for a link, UPI, Wi-Fi, contact or WhatsApp, with your logo.',
     action: 'Download QR code',
-    title: 'Free QR Code Generator with Logo — UPI, Wi-Fi, vCard | Fizzdoc',
+    title: 'Free QR Code Generator with Logo — UPI, Wi-Fi, vCard | MerQato Tools',
     description:
       'Make a free QR code with your logo, colours and frame for a link, UPI payment, Wi-Fi, contact card or WhatsApp. Never expires, no sign-up, no upload.',
     h1: 'Make a QR code with your logo, free',
@@ -1611,7 +1611,7 @@ TOOLS.push(
       ],
       [
         'Can I track scans or change the link later?',
-        'No, on purpose. Scan counts and editable (“dynamic”) codes need a server that every scan goes through, which would see who scans your code. Fizzdoc makes the code on your device and never sees it.',
+        'No, on purpose. Scan counts and editable (“dynamic”) codes need a server that every scan goes through, which would see who scans your code. MerQato Tools makes the code on your device and never sees it.',
       ],
       [
         'Will it still scan with a logo?',
@@ -1635,7 +1635,7 @@ TOOLS.push(
     name: 'Wi-Fi QR Code Generator',
     summary: 'Guests join your Wi-Fi by scanning a code: no typing the password.',
     action: 'Download QR code',
-    title: 'Free Wi-Fi QR Code Generator — Scan to Join, No Upload | Fizzdoc',
+    title: 'Free Wi-Fi QR Code Generator — Scan to Join, No Upload | MerQato Tools',
     description:
       'Make a free Wi-Fi QR code: guests scan it with the phone camera and join without typing the password. Add a logo and a frame. Nothing is uploaded.',
     h1: 'Make a Wi-Fi QR code: scan to join',
@@ -1652,7 +1652,7 @@ TOOLS.push(
       ],
       [
         'Is it safe to put my Wi-Fi password in a QR code?',
-        'The code contains the password, so anyone who can scan it can join, just as if they could read it. Put it where you would share the password anyway, and consider a separate guest network. Fizzdoc never sees the password: the code is made on your device.',
+        'The code contains the password, so anyone who can scan it can join, just as if they could read it. Put it where you would share the password anyway, and consider a separate guest network. MerQato Tools never sees the password: the code is made on your device.',
       ],
       [
         'Which security type should I pick?',
@@ -1673,7 +1673,7 @@ TOOLS.push(
     name: 'UPI QR Code Generator',
     summary: 'A payment QR code for your UPI ID that Google Pay, PhonePe, Paytm and BHIM can scan.',
     action: 'Download QR code',
-    title: 'Free UPI QR Code Generator — GPay, PhonePe, Paytm | Fizzdoc',
+    title: 'Free UPI QR Code Generator — GPay, PhonePe, Paytm | MerQato Tools',
     description:
       'Make a free UPI payment QR code for your shop or business: your UPI ID, name and an optional fixed amount. Works with every UPI app. No sign-up, no upload.',
     h1: 'Make a UPI payment QR code, free',
@@ -1694,7 +1694,7 @@ TOOLS.push(
       ],
       [
         'Is it safe?',
-        'The code only holds your UPI ID, name and the amount you set: no PIN or bank details. Scan it with your own UPI app before printing to check the name shown. Fizzdoc never sees your details.',
+        'The code only holds your UPI ID, name and the amount you set: no PIN or bank details. Scan it with your own UPI app before printing to check the name shown. MerQato Tools never sees your details.',
       ],
       [
         'Does the QR code expire?',
@@ -1711,7 +1711,7 @@ TOOLS.push(
     name: 'WhatsApp QR Code Generator',
     summary: 'A QR code that opens a WhatsApp chat with your number, with a message ready to send.',
     action: 'Download QR code',
-    title: 'Free WhatsApp QR Code Generator — Chat in One Scan | Fizzdoc',
+    title: 'Free WhatsApp QR Code Generator — Chat in One Scan | MerQato Tools',
     description:
       'Make a free WhatsApp QR code that opens a chat with your number and a ready message. Great for shops, menus and business cards. No sign-up, no upload.',
     h1: 'Make a WhatsApp QR code that opens a chat',
@@ -1749,7 +1749,7 @@ TOOLS.push(
     name: 'Contact Card (vCard) QR Code Generator',
     summary: 'A QR code that saves your name, phone, email and company to a phone’s contacts.',
     action: 'Download QR code',
-    title: 'Free vCard QR Code Generator — Contact Card QR, No Upload | Fizzdoc',
+    title: 'Free vCard QR Code Generator — Contact Card QR, No Upload | MerQato Tools',
     description:
       'Make a free vCard QR code for your business card: scanning it saves your name, phone, email, company and website to contacts. No sign-up, no upload.',
     h1: 'Make a contact card (vCard) QR code',
@@ -1787,11 +1787,11 @@ TOOLS.push(
     name: 'QR Code & Barcode Scanner',
     summary: 'Read a QR code or barcode with your camera or from a photo, even offline.',
     action: 'Scan',
-    title: 'Free QR Code & Barcode Scanner Online — Camera or Photo | Fizzdoc',
+    title: 'Free QR Code & Barcode Scanner Online — Camera or Photo | MerQato Tools',
     description:
       'Scan a QR code or barcode free with your camera or from a photo or screenshot. Join Wi-Fi, open links, save contacts. Works offline; nothing is uploaded.',
     h1: 'Scan a QR code or barcode, from the camera or a photo',
-    lede: 'Point your camera at a code, choose a photo, or paste a screenshot. Fizzdoc reads QR codes and barcodes (EAN, UPC, Code 128, Data Matrix, PDF417, Aztec and more), several in one picture, and shows what each one holds before you open anything. It works offline, and nothing leaves your device.',
+    lede: 'Point your camera at a code, choose a photo, or paste a screenshot. MerQato Tools reads QR codes and barcodes (EAN, UPC, Code 128, Data Matrix, PDF417, Aztec and more), several in one picture, and shows what each one holds before you open anything. It works offline, and nothing leaves your device.',
     steps: [
       'Click “Use camera” and point it at the code, or choose a photo, or paste a screenshot.',
       'Each code found is outlined and listed with what it holds.',
@@ -1800,7 +1800,7 @@ TOOLS.push(
     faq: [
       [
         'Is it safe to scan an unknown QR code?',
-        'Fizzdoc shows the full text of every code and never opens a link by itself, so you can check where it goes first. Watch for look-alike web addresses and for UPI codes that ask you to pay when you expected to receive money.',
+        'MerQato Tools shows the full text of every code and never opens a link by itself, so you can check where it goes first. Watch for look-alike web addresses and for UPI codes that ask you to pay when you expected to receive money.',
       ],
       [
         'Which codes can it read?',
@@ -1824,7 +1824,7 @@ TOOLS.push(
     name: 'Photo Editor',
     summary: 'Crop, turn, brighten and add words or emoji to a photo, right in your browser.',
     action: 'Download photo',
-    title: 'Free Photo Editor, No Upload or Sign-Up — Crop, Text, Emoji | Fizzdoc',
+    title: 'Free Photo Editor, No Upload or Sign-Up — Crop, Text, Emoji | MerQato Tools',
     description:
       'Edit a photo free in your browser: crop to square, 4:5 or story size, fix light and colour, add a look, text or emoji. No upload, no sign-up, full size.',
     h1: 'Edit a photo online without uploading it',
@@ -1870,10 +1870,10 @@ for (const c of IMAGE_CONVERSIONS) {
     name: `${c.from} to ${c.to}`,
     summary: `Convert ${c.from} images to ${c.to} in bulk.`,
     action: `Convert to ${c.to}`,
-    title: `${c.from} to ${c.to} Free — Convert Images Online, No Upload | Fizzdoc`,
+    title: `${c.from} to ${c.to} Free — Convert Images Online, No Upload | MerQato Tools`,
     description: `Convert ${c.from} images to ${c.to} in your browser, one or many at once. Fast, free, no watermark, and your pictures are never uploaded.`,
     h1: `Convert ${c.from} to ${c.to} — privately`,
-    lede: `${c.why} Fizzdoc converts your ${c.from} files right on your device.`,
+    lede: `${c.why} MerQato Tools converts your ${c.from} files right on your device.`,
     steps: [`Add one or more ${c.from} images.`, c.format === 'png' ? 'Nothing to set: PNG is lossless.' : 'Pick a quality, or keep the default.', `Click “Convert to ${c.to}” and download.`],
     faq: [
       PRIVACY_FAQ[0],
@@ -1894,7 +1894,7 @@ TOOLS.push(
     name: 'Add Page Numbers',
     summary: 'Number every page of a PDF.',
     action: 'Add page numbers',
-    title: 'Add Page Numbers to PDF Free — Online, No Upload | Fizzdoc',
+    title: 'Add Page Numbers to PDF Free — Online, No Upload | MerQato Tools',
     description:
       'Add page numbers to a PDF in your browser. Choose the position, the starting number and “Page 1 of 10” style. Nothing is uploaded. Free, no sign-up.',
     h1: 'Add page numbers to a PDF',
@@ -1914,7 +1914,7 @@ TOOLS.push(
     name: 'Watermark PDF',
     summary: 'Stamp text like CONFIDENTIAL across every page.',
     action: 'Add watermark',
-    title: 'Watermark PDF Free — Add Text Watermark, No Upload | Fizzdoc',
+    title: 'Watermark PDF Free — Add Text Watermark, No Upload | MerQato Tools',
     description:
       'Add a text watermark such as CONFIDENTIAL or DRAFT across every page of a PDF, in your browser. Choose the opacity. Nothing is uploaded. Free.',
     h1: 'Add a watermark to a PDF',
@@ -1934,7 +1934,7 @@ TOOLS.push(
     name: 'PDF to PNG',
     summary: 'Save every page as a lossless PNG image.',
     action: 'Convert to PNG',
-    title: 'PDF to PNG Free — Lossless Page Images, No Upload | Fizzdoc',
+    title: 'PDF to PNG Free — Lossless Page Images, No Upload | MerQato Tools',
     description:
       'Convert each page of a PDF to a sharp, lossless PNG image in your browser. Many pages download as one ZIP. Nothing is uploaded. Free.',
     h1: 'Convert PDF pages to PNG images',
@@ -1954,7 +1954,7 @@ TOOLS.push(
     name: 'Extract PDF Pages',
     summary: 'Save selected pages as a new PDF.',
     action: 'Extract pages',
-    title: 'Extract PDF Pages Free — Save Pages as New PDF, No Upload | Fizzdoc',
+    title: 'Extract PDF Pages Free — Save Pages as New PDF, No Upload | MerQato Tools',
     description:
       'Pull specific pages out of a PDF into a new file, in your browser. Type pages like 2, 5-7. Links and form fields are kept. Nothing is uploaded. Free.',
     h1: 'Extract pages from a PDF',
@@ -1973,7 +1973,7 @@ TOOLS.push(
     name: 'Reorder PDF Pages',
     summary: 'Put the pages of a PDF in a new order.',
     action: 'Reorder pages',
-    title: 'Reorder PDF Pages Free — Rearrange Pages, No Upload | Fizzdoc',
+    title: 'Reorder PDF Pages Free — Rearrange Pages, No Upload | MerQato Tools',
     description:
       'Rearrange the pages of a PDF by typing the order you want, like 3, 1-2, 4-. Runs in your browser; your file is never uploaded. Free, no sign-up.',
     h1: 'Reorder the pages of a PDF',
@@ -1992,7 +1992,7 @@ TOOLS.push(
     name: 'PNG to PDF',
     summary: 'Turn PNG screenshots and images into one PDF.',
     action: 'Create PDF',
-    title: 'PNG to PDF Free — Screenshots to One PDF, No Upload | Fizzdoc',
+    title: 'PNG to PDF Free — Screenshots to One PDF, No Upload | MerQato Tools',
     description:
       'Combine PNG screenshots and images into a single PDF in your browser, one page per image, at full quality. Nothing is uploaded. Free, no watermark.',
     h1: 'Convert PNG images to PDF',
@@ -2013,7 +2013,7 @@ TOOLS.push(
     summary: 'Inspect camera, date and GPS location tags, then strip all metadata.',
     action: 'Remove metadata',
     input: { accept: 'image/*', multiple: true },
-    title: 'Free EXIF Viewer & Metadata Remover — No Upload | Fizzdoc',
+    title: 'Free EXIF Viewer & Metadata Remover — No Upload | MerQato Tools',
     description:
       'View and remove EXIF, GPS location, camera model and date metadata from JPG, PNG and WebP photos free in your browser. Batch supported, nothing uploaded.',
     h1: 'View and remove photo EXIF and GPS data without uploading',
@@ -2027,7 +2027,7 @@ TOOLS.push(
       PRIVACY_FAQ[0],
       [
         'Does removing EXIF lower JPEG quality?',
-        'No. For JPEG files, Fizzdoc strips only metadata segments (EXIF, XMP, IPTC and comments) and keeps the original image pixels untouched.',
+        'No. For JPEG files, MerQato Tools strips only metadata segments (EXIF, XMP, IPTC and comments) and keeps the original image pixels untouched.',
       ],
       [
         'Can I clean multiple photos at once?',
@@ -2044,7 +2044,7 @@ TOOLS.push(
     summary: 'Black out or blur faces, text and sensitive areas permanently.',
     action: 'Download redacted image',
     input: { accept: 'image/*' },
-    title: 'Free Image Redactor — Blur or Black Out Areas, No Upload | Fizzdoc',
+    title: 'Free Image Redactor — Blur or Black Out Areas, No Upload | MerQato Tools',
     description:
       'Permanently blur or black out faces, license plates, addresses and private details in a photo free in your browser. Keyboard accessible, nothing uploaded.',
     h1: 'Blur or black out parts of an image without uploading it',
@@ -2058,7 +2058,7 @@ TOOLS.push(
       PRIVACY_FAQ[0],
       [
         'Can someone undo the blur or black box later?',
-        'No. Fizzdoc flattens the redactions directly into the exported image pixels and removes EXIF metadata.',
+        'No. MerQato Tools flattens the redactions directly into the exported image pixels and removes EXIF metadata.',
       ],
       [
         'Can I use the image redactor with a keyboard?',
@@ -2074,7 +2074,7 @@ TOOLS.push(
     name: 'Document Scanner',
     summary: 'Scan paper pages with your camera or photos, flatten corners, apply filters, and save as PDF.',
     action: 'Download PDF',
-    title: 'Document Scanner Free — Photo to Clean PDF in Browser | Fizzdoc',
+    title: 'Document Scanner Free — Photo to Clean PDF in Browser | MerQato Tools',
     description:
       'Scan paper documents from your camera or photos into a clean multi-page PDF with perspective fix and filters. Free, offline, no upload.',
     h1: 'Scan paper documents to PDF without uploading them',
@@ -2103,7 +2103,7 @@ TOOLS.push(
     name: 'Video Editor',
     summary: 'Trim, mute, boost volume, rotate, extract audio, or compress MP4 and WebM clips.',
     action: 'Export video',
-    title: 'Free Video Editor — Trim, Mute, Rotate, Compress Online | Fizzdoc',
+    title: 'Free Video Editor — Trim, Mute, Rotate, Compress Online | MerQato Tools',
     description:
       'Trim, mute, boost volume, rotate, extract audio, or compress MP4 and WebM videos in your browser. Free, offline, no upload, no watermark.',
     h1: 'Edit videos in your browser without uploading them',
@@ -2120,7 +2120,7 @@ TOOLS.push(
       ],
       [
         'Will a long 1080p video crash my phone?',
-        'Large clips need a lot of memory to re-encode in a phone browser. Fizzdoc warns you before starting and lets you cap output resolution at 720p or 480p or trim a shorter section.',
+        'Large clips need a lot of memory to re-encode in a phone browser. MerQato Tools warns you before starting and lets you cap output resolution at 720p or 480p or trim a shorter section.',
       ],
       ...PRIVACY_FAQ,
     ],
@@ -2134,7 +2134,7 @@ TOOLS.push(
     name: 'Compress Video',
     summary: 'Shrink an MP4, MOV, or WebM video to fit 16 MB for WhatsApp or any target size.',
     action: 'Compress video',
-    title: 'Compress Video Free — Shrink MP4 to 16 MB for WhatsApp | Fizzdoc',
+    title: 'Compress Video Free — Shrink MP4 to 16 MB for WhatsApp | MerQato Tools',
     description:
       'Shrink MP4, MOV, and WebM videos to fit 16 MB for WhatsApp or any target size right in your browser. Free, private, no upload, no watermark.',
     h1: 'Compress video for WhatsApp without uploading it',
@@ -2147,7 +2147,7 @@ TOOLS.push(
     faq: [
       [
         'How does the 16 MB WhatsApp preset work?',
-        'Fizzdoc calculates a safe video and audio bitrate from your clip length so the finished MP4 stays under 16 MB, automatically stepping down to 720p or 480p for longer clips.',
+        'MerQato Tools calculates a safe video and audio bitrate from your clip length so the finished MP4 stays under 16 MB, automatically stepping down to 720p or 480p for longer clips.',
       ],
       ...PRIVACY_FAQ,
     ],
@@ -2161,7 +2161,7 @@ TOOLS.push(
     name: 'Extract Audio from Video',
     summary: 'Pull the sound track out of an MP4, MOV, or WebM video as M4A, MP3, or WAV.',
     action: 'Extract audio',
-    title: 'Extract Audio from Video Free — MP4 to M4A, MP3 or WAV | Fizzdoc',
+    title: 'Extract Audio from Video Free — MP4 to M4A, MP3 or WAV | MerQato Tools',
     description:
       'Pull the audio track out of an MP4, WebM, or MOV video as M4A, MP3, or WAV inside your browser. Free, private, no upload, works offline.',
     h1: 'Extract audio from video without uploading it',
@@ -2188,7 +2188,7 @@ TOOLS.push(
     name: 'Merge Videos',
     summary: 'Join multiple MP4, MOV, or WebM clips, change speed, reverse playback, or resize to 9:16.',
     action: 'Merge & export',
-    title: 'Merge Videos Free — Join MP4 Clips, Speed, Reverse | Fizzdoc',
+    title: 'Merge Videos Free — Join MP4 Clips, Speed, Reverse | MerQato Tools',
     description:
       'Merge multiple MP4, MOV, or WebM clips, change video speed, reverse playback, or resize to 9:16 for Reels and Shorts in your browser. Free, no upload.',
     h1: 'Merge videos and change speed without uploading them',
@@ -2201,7 +2201,7 @@ TOOLS.push(
     faq: [
       [
         'Can I merge videos with different resolutions?',
-        'Yes. Fizzdoc frames every clip onto a single canvas using crop-to-fill or padded fit so clips with different sizes join smoothly.',
+        'Yes. MerQato Tools frames every clip onto a single canvas using crop-to-fill or padded fit so clips with different sizes join smoothly.',
       ],
       [
         'Why is reverse playback limited on long clips?',
@@ -2219,7 +2219,7 @@ TOOLS.push(
     name: 'Resize Video for Reels',
     summary: 'Reframe MP4, MOV, or WebM clips to 9:16 for Reels and Shorts or 1:1 square with crop or pad.',
     action: 'Export video',
-    title: 'Resize Video for Reels Free — 9:16 Shorts and 1:1 | Fizzdoc',
+    title: 'Resize Video for Reels Free — 9:16 Shorts and 1:1 | MerQato Tools',
     description:
       'Reframe MP4, MOV, or WebM videos to 9:16 for Reels and Shorts or 1:1 square with crop or pad right in your browser. Free, offline, no upload.',
     h1: 'Resize video to 9:16 for Reels and Shorts without uploading',
@@ -2246,7 +2246,7 @@ TOOLS.push(
     name: 'Add Text to Video',
     summary: 'Add timed captions or titles, fade in and out, and mix background music into MP4 or WebM.',
     action: 'Export video',
-    title: 'Add Text to Video Free — Timed Captions, Fade, Music | Fizzdoc',
+    title: 'Add Text to Video Free — Timed Captions, Fade, Music | MerQato Tools',
     description:
       'Add timed text overlays, fade in and out, or background music to MP4, MOV, and WebM videos in your browser. Free, offline, no upload, no watermark.',
     h1: 'Add text overlays and fades to video without uploading',
@@ -2272,7 +2272,7 @@ TOOLS.push(
     name: 'Add Music to Video',
     summary: 'Mix background music into an MP4, MOV, or WebM video with per-track volume sliders and fades.',
     action: 'Export video',
-    title: 'Add Music to Video Free — Mix Audio, Volume and Fade | Fizzdoc',
+    title: 'Add Music to Video Free — Mix Audio, Volume and Fade | MerQato Tools',
     description:
       'Mix background music into an MP4, MOV, or WebM video with per-track volume sliders and smooth fade in and out right in your browser. Free, no upload.',
     h1: 'Add background music to video without uploading it',
@@ -2285,7 +2285,7 @@ TOOLS.push(
     faq: [
       [
         'What happens if my music track is shorter than the video?',
-        'Leave “Loop music if shorter than video” checked and Fizzdoc seamlessly repeats the track to cover the full clip.',
+        'Leave “Loop music if shorter than video” checked and MerQato Tools seamlessly repeats the track to cover the full clip.',
       ],
       ...PRIVACY_FAQ,
     ],
@@ -2298,7 +2298,7 @@ TOOLS.push(
     name: 'Video Filters & Effects',
     summary: 'Apply colour filters, transitions, stickers, picture-in-picture, voice-over, and voice effects.',
     action: 'Export video',
-    title: 'Video Filters and Effects Free — PiP, Stickers, Voice | Fizzdoc',
+    title: 'Video Filters and Effects Free — PiP, Stickers, Voice | MerQato Tools',
     description:
       'Apply video filters, transitions, stickers, picture-in-picture, voice-over, and voice changer effects to MP4 and WebM in your browser. Free, no upload.',
     h1: 'Add video filters, stickers, and PiP without uploading',
@@ -2324,7 +2324,7 @@ TOOLS.push(
     name: 'Video Voice-over & Changer',
     summary: 'Record or add a voice-over to MP4/WebM with built-in chipmunk, deep, robot, and echo voice effects.',
     action: 'Export video',
-    title: 'Add Voiceover to Video Free — Record and Voice Changer | Fizzdoc',
+    title: 'Add Voiceover to Video Free — Record and Voice Changer | MerQato Tools',
     description:
       'Record a voice-over or add audio to MP4 and WebM videos with built-in voice changer effects (deep, chipmunk, robot, echo) in your browser. Free, no upload.',
     h1: 'Record voice-over and change voice on video locally',
@@ -2367,7 +2367,7 @@ for (const o of OFFICE) {
       name: `Remove ${o.app} Metadata`,
       summary: `Erase author, company and editor names from a .${o.ext}.`,
       action: 'Remove metadata',
-      title: `Remove ${o.app} Metadata Free — Clean ${o.ext.toUpperCase()}, No Upload | Fizzdoc`,
+      title: `Remove ${o.app} Metadata Free — Clean ${o.ext.toUpperCase()}, No Upload | MerQato Tools`,
       description: `Delete author, editor, company, title and thumbnail from ${o.a} ${o.app} file in your browser. Works with ${o.google} downloads. Free; nothing is uploaded.`,
       h1: `Remove hidden metadata from ${o.a} ${o.app} ${o.thing}`,
       lede: `Every .${o.ext} records who created it, who edited it last and which company it belongs to. Erase those details before you send it — without uploading the file anywhere.`,
@@ -2389,7 +2389,7 @@ for (const o of OFFICE) {
       name: `Extract Images from ${o.app}`,
       summary: `Save every picture in a .${o.ext} at original quality.`,
       action: 'Extract images',
-      title: `Extract Images from ${o.app} Free — ${o.ext.toUpperCase()} to ZIP, No Upload | Fizzdoc`,
+      title: `Extract Images from ${o.app} Free — ${o.ext.toUpperCase()} to ZIP, No Upload | MerQato Tools`,
       description: `Download every picture embedded in ${o.a} ${o.app} ${o.thing} as a ZIP, at original resolution. Works with ${o.google} downloads. Free; runs in your browser.`,
       h1: `Extract all images from ${o.a} ${o.app} ${o.thing}`,
       lede: `Get every photo, logo and chart image out of a .${o.ext} in its original format and resolution — no screenshots, no re-compression, no upload.`,
@@ -2411,7 +2411,7 @@ for (const o of OFFICE) {
       name: `Compress ${o.app}`,
       summary: `Shrink a .${o.ext} by optimizing its pictures.`,
       action: `Compress ${o.app}`,
-      title: `Compress ${o.app} File Free — Reduce ${o.ext.toUpperCase()} Size, No Upload | Fizzdoc`,
+      title: `Compress ${o.app} File Free — Reduce ${o.ext.toUpperCase()} Size, No Upload | MerQato Tools`,
       description: `Reduce the size of ${o.a} ${o.app} file by recompressing its photos, in your browser. Content and formatting stay the same. Free; nothing is uploaded.`,
       h1: `Compress ${o.a} ${o.app} ${o.thing}`,
       lede: `Make a .${o.ext} small enough to email by recompressing oversized photos inside it. Text, formatting and everything else stay exactly the same.`,
@@ -2420,7 +2420,7 @@ for (const o of OFFICE) {
         PRIVACY_FAQ[0],
         [
           'How much smaller will it get?',
-          'Files with large photos often shrink by half or more. Files that are mostly text are already compact; if Fizzdoc cannot make a file smaller, it tells you and keeps the original.',
+          'Files with large photos often shrink by half or more. Files that are mostly text are already compact; if MerQato Tools cannot make a file smaller, it tells you and keeps the original.',
         ],
         googleFaq(o),
         PRIVACY_FAQ[1],
@@ -3002,12 +3002,12 @@ export const FORMATS: Record<Format, { label: string; badge: string; ext: string
 };
 
 export const HOME = {
-  title: 'Fizzdoc — Free PDF Tools, Photo Editor, Background Remover. No Upload',
+  title: 'MerQato Tools — Free PDF Tools, Photo Editor, Background Remover. No Upload',
   description:
     'Free tools in your browser: edit and convert PDFs, edit photos, remove backgrounds with AI, make collages and turn speech into text. No uploads, no sign-up.',
   h1: 'Free PDF, photo and audio tools that never see your files',
   lede: 'Edit photos, remove backgrounds and make collages. Edit, compress, convert and OCR PDFs. Turn speech into text, cut audio, and convert Word, Excel and PowerPoint. Everything runs in your browser — your files never leave your device.',
-  what: 'Fizzdoc is a free, open-source set of file tools for PDFs, photos, audio, Word, Excel and PowerPoint that runs entirely in your web browser. PDFs are processed with the qpdf, pdf.js and pdf-lib engines, text recognition uses Tesseract, speech to text uses Whisper, and background removal uses the BiRefNet AI model, all on your own device — so nothing is ever uploaded to a server.',
+  what: 'MerQato Tools is a free, open-source set of file tools for PDFs, photos, audio, Word, Excel and PowerPoint that runs entirely in your web browser. PDFs are processed with the qpdf, pdf.js and pdf-lib engines, text recognition uses Tesseract, speech to text uses Whisper, and background removal uses the BiRefNet AI model, all on your own device — so nothing is ever uploaded to a server.',
   faq: [
     PRIVACY_FAQ[0],
     [
@@ -3015,16 +3015,16 @@ export const HOME = {
       'Yes. The file is opened and processed inside your browser tab and is never sent anywhere, so there is no copy on a server that could leak, be sold or be hacked. Your browser enforces this, you can confirm it in the Network tab, and closing the tab clears everything.',
     ],
     [
-      'How is Fizzdoc different from other online PDF tools?',
-      'Many online PDF tools process your document on their own servers. Fizzdoc does the work in your browser tab instead, so there is nothing to upload, store or delete afterwards. It is also open source, and it warns you whenever something such as a bookmark cannot be carried over instead of silently dropping it.',
+      'How is MerQato Tools different from other online PDF tools?',
+      'Many online PDF tools process your document on their own servers. MerQato Tools does the work in your browser tab instead, so there is nothing to upload, store or delete afterwards. It is also open source, and it warns you whenever something such as a bookmark cannot be carried over instead of silently dropping it.',
     ],
     [
       'Does it work with Google Docs, Sheets and Slides?',
-      'Yes. Download the file from Google as a Word, Excel or PowerPoint file (File → Download) and use the matching Fizzdoc tool. Nothing is sent to Google or to Fizzdoc.',
+      'Yes. Download the file from Google as a Word, Excel or PowerPoint file (File → Download) and use the matching MerQato Tools tool. Nothing is sent to Google or to MerQato Tools.',
     ],
     [
       'Does it work on my phone?',
-      'Yes. Fizzdoc works in current versions of Chrome, Safari, Firefox and Edge on desktop and mobile. Very large files may exceed a phone’s memory; Fizzdoc checks this before starting.',
+      'Yes. MerQato Tools works in current versions of Chrome, Safari, Firefox and Edge on desktop and mobile. Very large files may exceed a phone’s memory; MerQato Tools checks this before starting.',
     ],
     PRIVACY_FAQ[1],
   ] as [string, string][],

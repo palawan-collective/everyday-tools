@@ -35,8 +35,8 @@
 /* Format accents. Set on a tool page's <body> and on every card and badge. */
 .fmt-pdf,
 [data-format='pdf'] {
-  --accent: #e5322d;
-  --accent-2: #b91c1c;
+  --accent: #d6001c;
+  --accent-2: #a50015;
 }
 .fmt-word,
 [data-format='word'] {

@@ -28,7 +28,7 @@ const FIELDS: Record<Kind, Field[]> = {
 };
 const KINDS = Object.keys(FIELDS) as Kind[];
 /** What a new code holds before anything is typed, so the preview is never empty. */
-const SAMPLE: Partial<Record<Kind, Fields>> = { url: { url: 'https://fizzdoc.com' } };
+const SAMPLE: Partial<Record<Kind, Fields>> = { url: { url: 'https://tools.merqato.digital' } };
 
 /** One-click looks. Each sets the whole style, so picking one after another never mixes them. */
 const TEMPLATES: [name: string, style: Partial<Style>][] = [
@@ -46,7 +46,7 @@ const TEMPLATES: [name: string, style: Partial<Style>][] = [
   ['clear', { dots: 'rounded', eyeFrame: 'rounded', eyeBall: 'rounded', background: '' }],
 ];
 /** A small sample code as a picture: its frame text stays part of the picture, not the button's name. */
-const thumb = (style: Style) => Object.assign(document.createElement('img'), { src: `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg('Fizzdoc', style).svg)}`, alt: '' });
+const thumb = (style: Style) => Object.assign(document.createElement('img'), { src: `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg('MerQato Tools', style).svg)}`, alt: '' });
 /** Built-in logo icons: name, circle colour, white line drawing on a 24×24 grid. */
 const ICONS: [name: string, color: string, glyph: string][] = [
   ['wifi', '#2563eb', '<path d="M5 10.5a10 10 0 0 1 14 0M7.5 13a6.5 6.5 0 0 1 9 0M10 15.5a3 3 0 0 1 4 0"/><circle cx="12" cy="18" r=".6" fill="#fff"/>'],
