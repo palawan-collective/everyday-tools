@@ -56,5 +56,12 @@
     "app.remove": "Alisin",
     "offline.install": "I-install ang app",
     "offline.needed": "Kailangan ng internet sa unang pag-load. Pagkatapos, gumagana ito offline."
+  },
+  "home": {
+    "title": "MerQato Tools — Libreng PDF tools, photo editor, background remover. Walang upload",
+    "description": "Libreng tool sa browser: i-edit at i-convert ang PDF, i-edit ang larawan, alisin ang background gamit ang AI, gumawa ng collage at gawing text ang audio. Walang upload, walang sign-up.",
+    "h1": "Libreng PDF, photo at audio tools na hindi kailanman nakikita ang mga file mo",
+    "lede": "I-edit ang larawan, alisin ang background at gumawa ng collage. I-edit, i-compress, i-convert at i-OCR ang PDF. Gawing text ang audio, i-cut ang tunog, at i-convert ang Word, Excel at PowerPoint. Lahat ay tumatakbo sa browser mo — hindi kailanman lumalabas ang mga file mo sa device.",
+    "what": "Ang MerQato Tools ay libre at open-source na set ng tool para sa PDF, larawan, audio, Word, Excel at PowerPoint na tumatakbo nang buo sa browser mo. Pinoproseso ang PDF gamit ang qpdf, pdf.js at pdf-lib, ang text recognition ay Tesseract, ang speech to text ay Whisper, at ang background removal ay ang BiRefNet AI model — lahat sa device mo, kaya walang ina-upload sa server."
   }
 }
