@@ -499,7 +499,8 @@ function mainHtml(c: Copy, page: Page) {
   <p class="lede">${esc(PRIVACY.lede)}</p>
 </section>
 ${faqHtml(c, PRIVACY.faq)}
-${proofHtml(c)}`;
+${proofHtml(c)}
+${siteFooter(c)}`;
   if (!page.tool) {
     const home = c.home;
     const merge = TOOLS.find((t) => t.slug === 'merge-pdf');
@@ -538,7 +539,9 @@ ${createHtml(c)}
   <p class="prose">${esc(home.what)}</p>
 </section>
 ${proofHtml(c)}
-${faqHtml(c, home.faq)}`;
+${faqHtml(c, home.faq)}
+${siteFooter(c)}
+`;
   }
   const tool = c.tool(page.tool);
   // Photo tools point to each other first; then the same kind of file, then everything else.
@@ -566,7 +569,8 @@ ${faqHtml(c, tool.faq)}
 <section class="section" aria-labelledby="more">
   <div class="section-head"><h2 id="more">${esc(c.t('tool.more'))}</h2></div>
   ${toolCards(c, related)}
-</section>`;
+</section>
+${siteFooter(c)}`;
 }
 
 // Ready-to-use examples: they answer searches like "Mermaid flowchart example" and show exactly what a
@@ -631,6 +635,39 @@ const footerHtml = (c: Copy) =>
         .map((t) => `<li><a href="${c.link(t)}">${esc(t.name)}</a></li>`)
         .join('')}</ul></div>`,
   ).join('');
+
+function siteFooter(c: Copy) {
+  return `
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.2 2.6h7.7l5.1 5.1v12.1a1.6 1.6 0 0 1-1.6 1.6H6.2a1.6 1.6 0 0 1-1.6-1.6V4.2a1.6 1.6 0 0 1 1.6-1.6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.6 2.8v5.1h5.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9.7" cy="15.9" r="2.75" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="14.3" cy="12" r="1.65" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10.9" cy="9.1" r="1.05" fill="currentColor"/></svg></div>
+      <span class="footer-name">${esc(SITE.name)}</span>
+      <p class="footer-about">${esc(c.t('footer.about'))}</p>
+    </div>
+    <div class="footer-links">
+      <h3 id="footer-title">${esc(c.t('footer.links'))}</h3>
+      <a href="${c.link()}">${esc(c.t('footer.home'))}</a>
+      <a href="${c.link()}#tools">${esc(c.t('footer.tools'))}</a>
+      <a href="${SITE.repo}" target="_blank" rel="noopener">${esc(c.t('footer.repo'))}</a>
+      <a href="${c.link()}#privacy">${esc(c.t('footer.privacy'))}</a>
+    </div>
+    <div class="footer-social">
+      <h3>${esc(c.t('footer.follow'))}</h3>
+      <div class="footer-social-icons">
+        <a href="${SITE.repo}" target="_blank" rel="noopener" aria-label="${esc(c.t('footer.github'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-4.75 0-2.8-4.31-4.88-8.39-5.43a20.1 20.1 0 0 0-3.28-.25c-8.94 0-17.5 3.88-17.5 8.66a20.13 20.13 0 0 0 1.94 5.76c-.93-.23-1.76-.6-2.55-1.17-.09-.23-.17-.47-.25-.75a1 1 0 0 1 .04-.42c1.7-2.73 5.5-3.57 8.63-1.95a20.6 20.6 0 0 1 3.52-.6c7.17 0 13.52 4.3 13.52 9.47 0 1.36-.12 2.67-.31 3.96 1.05-.08 2.1-.15 3.17-.38 1.43-.31 2.5-.82 3.14-1.7"/></svg></a>
+        <a href="https://www.facebook.com/palawancollective" target="_blank" rel="noopener" aria-label="${esc(c.t('footer.facebook'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://x.com/merqato" target="_blank" rel="noopener" aria-label="${esc(c.t('footer.twitter'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+        <a href="https://www.instagram.com/merqatodigital" target="_blank" rel="noopener" aria-label="${esc(c.t('footer.instagram'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><circle cx="17.5" cy="6.5" r="1.25"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>${esc(c.t('footer.copyright'))} ${new Date().getFullYear()} MerQato Digital / Palawan Collective</p>
+      <p><a href="https://merqato.digital" target="_blank" rel="noopener">${esc(c.t('footer.mainSite'))}</a></p>
+    </div>
+  </div>
+</footer>`;
+}
 
 const OG_LOCALE: Record<Lang, string> = {
   en: 'en_US', hi: 'hi_IN', bn: 'bn_IN', mr: 'mr_IN', ta: 'ta_IN', te: 'te_IN', es: 'es_ES', pt: 'pt_BR',
@@ -754,7 +791,8 @@ function altHtml(c: Copy, alt: Alternative | 'hub') {
   </ul>
 </section>
 ${proofHtml(c)}
-${faqHtml(c, h.faq)}`;
+${faqHtml(c, h.faq)}
+${siteFooter(c)}`;
   }
   return `
 <nav class="crumbs" aria-label="${esc(c.t('crumbs.label'))}"><a href="${c.link()}">${SITE.name}</a><span aria-hidden="true">/</span><a href="${hub}">Compare</a><span aria-hidden="true">/</span><span aria-current="page">${esc(alt.brand)} alternative</span></nav>
@@ -777,13 +815,14 @@ ${faqHtml(c, h.faq)}`;
   ${toolCards(c, altTools(alt))}
 </section>
 ${proofHtml(c)}
-${faqHtml(c, alt.faq)}
-<section class="section" aria-labelledby="more">
-  <div class="section-head"><h2 id="more">More comparisons</h2></div>
-  <p class="prose">${ALTERNATIVES.filter((a) => a !== alt)
-    .map((a) => `<a href="/${a.slug}/">${esc(a.brand)} alternative</a>`)
-    .join(' · ')} · <a href="${hub}">All comparisons</a></p>
-</section>`;
+  ${faqHtml(c, alt.faq)}
+  <section class="section" aria-labelledby="more">
+    <div class="section-head"><h2 id="more">More comparisons</h2></div>
+    <p class="prose">${ALTERNATIVES.filter((a) => a !== alt)
+      .map((a) => `<a href="/${a.slug}/">${esc(a.brand)} alternative</a>`)
+      .join(' · ')} · <a href="${hub}">All comparisons</a></p>
+  </section>
+  ${siteFooter(c)}`;
 }
 
 function altJsonLd(alt: Alternative | 'hub', url: string) {

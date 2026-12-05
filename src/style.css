@@ -1608,6 +1608,85 @@ dialog p {
 .site-footer ul a:hover {
   color: var(--text);
 }
+.footer-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--panel);
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+}
+.footer-mark svg {
+  width: 20px;
+  height: 20px;
+  color: var(--accent);
+}
+.footer-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text);
+  display: block;
+  margin-bottom: 6px;
+}
+.footer-about {
+  max-width: 260px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.site-footer h3 {
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: 0;
+}
+.site-footer a {
+  color: var(--muted);
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+.site-footer a:hover {
+  color: var(--accent);
+}
+.footer-social {
+  grid-column: 1 / -1;
+  grid-column: span 1;
+}
+.footer-social-icons {
+  display: flex;
+  gap: 14px;
+  margin-top: 8px;
+}
+.footer-social-icons svg {
+  width: 20px;
+  height: 20px;
+  color: var(--muted);
+}
+.footer-social-icons svg:hover {
+  color: var(--accent);
+}
+.footer-copy {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  color: var(--faint);
+  font-size: 0.85rem;
+  text-align: center;
+}
+.footer-copy p {
+  margin: 6px 0;
+}
+.footer-copy a {
+  color: var(--accent);
+}
+@media (max-width: 860px) {
+  .footer-social {
+    grid-column: span 2;
+  }
+}
 .footer-line {
   margin-top: 48px;
   padding-top: 24px;
