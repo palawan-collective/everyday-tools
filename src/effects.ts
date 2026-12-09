@@ -7,8 +7,11 @@ function setUpThemeToggle() {
   const button = document.getElementById('theme-toggle');
   const root = document.documentElement;
   button?.addEventListener('click', () => {
-    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    const dark = root.dataset.theme === 'dark';
     root.dataset.theme = dark ? 'light' : 'dark';
+    if (location.hostname === 'merqato.digital' || location.hostname.endsWith('.merqato.digital')) {
+      document.cookie = `merqato_theme=${root.dataset.theme}; Domain=merqato.digital; Path=/; Max-Age=31536000; SameSite=Lax; Secure`;
+    }
     try {
       localStorage.setItem('theme', root.dataset.theme);
     } catch {
