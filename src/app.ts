@@ -1,5 +1,6 @@
 import './style.css';
-import '@fontsource-variable/inter';
+import '@fontsource-variable/jost';
+import '@fontsource-variable/cormorant-garamond';
 import { setUpEffects } from './effects';
 import { setUpMine } from './mine';
 import { setUpSearch } from './search';

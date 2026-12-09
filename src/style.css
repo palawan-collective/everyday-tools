@@ -2,19 +2,18 @@
    PowerPoint orange). Light and dark follow the system unless the visitor picks one. */
 
 :root {
-  /* One token list: light-dark() picks a side from color-scheme, which follows the system
-     unless the visitor chose a theme (html[data-theme], set by theme.js / effects.ts). */
-  color-scheme: light dark;
-  --bg: light-dark(#fafafa, #09090b);
-  --surface: light-dark(#ffffff, #111113);
-  --surface-2: light-dark(#f4f4f5, #18181b);
-  --text: light-dark(#09090b, #fafafa);
-  --muted: light-dark(#52525b, #a1a1aa);
-  --faint: light-dark(#a1a1aa, #71717a);
-  --line: light-dark(#e4e4e7, #27272a);
-  --line-strong: light-dark(#d4d4d8, #3f3f46);
-  --ink: light-dark(#18181b, #fafafa);
-  --ink-text: light-dark(#fafafa, #09090b);
+  /* Theme follows the site preference, with light mode as the default. */
+  color-scheme: light;
+  --bg: light-dark(#f5f0e6, #12100e);
+  --surface: light-dark(#fffaf1, #1b1714);
+  --surface-2: light-dark(#ece4d4, #26211b);
+  --text: light-dark(#161513, #e8dfc8);
+  --muted: light-dark(#51483c, #c8bea8);
+  --faint: light-dark(#7b6d59, #a89b84);
+  --line: light-dark(#d4cbb8, #39342b);
+  --line-strong: light-dark(#c2b49a, #544b3d);
+  --ink: light-dark(#161513, #e8dfc8);
+  --ink-text: light-dark(#f5f0e6, #12100e);
   --shade: light-dark(rgb(0 0 0 / 0.08), rgb(0 0 0 / 0.5));
   --shadow-sm: 0 1px 2px var(--shade);
   --shadow-md: 0 1px 2px var(--shade), 0 8px 24px -8px var(--shade);
@@ -23,7 +22,7 @@
   --radius: 14px;
   --accent: var(--ink);
   --accent-2: var(--ink);
-  --font: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font: 'Jost Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 :root[data-theme='light'] {
   color-scheme: light;
@@ -118,7 +117,7 @@ a:hover {
   border-radius: 6px;
 }
 body:not([data-format]) :focus-visible {
-  outline-color: #2f6fdb;
+  outline-color: #d6001c;
 }
 
 [hidden] {
@@ -132,6 +131,7 @@ body:not([data-format]) :focus-visible {
 h1,
 h2,
 h3 {
+  font-family: 'Cormorant Garamond Variable', Georgia, serif;
   margin: 0;
   font-weight: 650;
   letter-spacing: -0.025em;
@@ -219,14 +219,12 @@ main {
   place-items: center;
   width: 28px;
   height: 28px;
-  border-radius: 8px;
-  background: linear-gradient(145deg, #e11d33, #a50015);
-  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.12), var(--shadow-sm);
+  flex: none;
 }
 .brand-mark svg {
-  width: 20px;
-  height: 20px;
-  color: #fff;
+  width: 28px;
+  height: 17px;
+  color: #d6001c;
 }
 
 .site-header nav {
@@ -326,22 +324,14 @@ main {
   stroke-width: 2;
   stroke-linecap: round;
 }
-.theme-toggle .moon {
+.theme-toggle .sun {
   display: none;
 }
 :root[data-theme='dark'] .theme-toggle .sun {
-  display: none;
-}
-:root[data-theme='dark'] .theme-toggle .moon {
   display: block;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) .theme-toggle .sun {
-    display: none;
-  }
-  :root:not([data-theme='light']) .theme-toggle .moon {
-    display: block;
-  }
+:root[data-theme='dark'] .theme-toggle .moon {
+  display: none;
 }
 
 @media (max-width: 900px) {
