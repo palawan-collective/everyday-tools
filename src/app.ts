@@ -1,6 +1,9 @@
 import './style.css';
-import '@fontsource-variable/jost';
-import '@fontsource-variable/cormorant-garamond';
+import '@fontsource/open-sans-condensed/700.css';
+import '@fontsource-variable/open-sans';
+import '@fontsource/eb-garamond/500-italic.css';
+import '@fontsource/eb-garamond/600-italic.css';
+import '@fontsource-variable/jetbrains-mono';
 import { setUpEffects } from './effects';
 import { setUpMine } from './mine';
 import { setUpSearch } from './search';

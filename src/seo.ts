@@ -82,6 +82,13 @@ const CSP = [
 const esc = (text: string) =>
   text.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
+/** Home hero headline: "line one|accent line" — the part after | is set in crimson serif italic. */
+const heroHeading = (text: string) => {
+  const idx = text.indexOf('|');
+  if (idx === -1) return esc(text);
+  return `${esc(text.slice(0, idx).trimEnd())} <em class="accent">${esc(text.slice(idx + 1).trimStart())}</em>`;
+};
+
 const FORMAT_ORDER = Object.keys(FORMATS) as Format[];
 
 const faqHtml = (c: Copy, faq: [string, string][]) => `
@@ -508,7 +515,7 @@ ${siteFooter(c)}`;
 <section class="hero hero-home">
   <div class="hero-copy">
     <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>${esc(c.t('home.eyebrow'))}</p>
-    <h1>${esc(home.h1)}</h1>
+    <h1>${heroHeading(home.h1)}</h1>
     <p class="lede">${esc(home.lede)}</p>
     <div class="actions"><a class="button primary" href="${c.link(merge)}">${esc(c.t('home.cta'))}</a><a class="button" href="#tools">${esc(c.t('home.browse', { n: TOOLS.length }))}</a></div>
     <div class="tool-search" role="search">
@@ -636,34 +643,50 @@ const footerHtml = (c: Copy) =>
         .join('')}</ul></div>`,
   ).join('');
 
+// The footer follows the merQato.digital home page: one quiet band on the page colour, the
+// wordmark, email and social icons on the left, plain underlined links on the right, then a
+// collapsed notes row and the legal line. Nothing boxed, nothing shouting.
 function siteFooter(c: Copy) {
+  const year = new Date().getFullYear();
+  const format = (f: string) => c.t(`format.${f}` as 'format.pdf');
+  const external = ' target="_blank" rel="noopener"';
+  const arrow = ' <span class="footer-arrow" aria-hidden="true">↗</span>';
   return `
-<footer class="site-footer" aria-labelledby="footer-title">
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <div class="footer-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.2 2.6h7.7l5.1 5.1v12.1a1.6 1.6 0 0 1-1.6 1.6H6.2a1.6 1.6 0 0 1-1.6-1.6V4.2a1.6 1.6 0 0 1 1.6-1.6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.6 2.8v5.1h5.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9.7" cy="15.9" r="2.75" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="14.3" cy="12" r="1.65" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10.9" cy="9.1" r="1.05" fill="currentColor"/></svg></div>
-      <span class="footer-name">${esc(SITE.name)}</span>
-      <p class="footer-about">${esc(c.t('footer.about'))}</p>
-    </div>
-    <div class="footer-links">
-      <h3 id="footer-title">${esc(c.t('footer.links'))}</h3>
-      <a href="${c.link()}">${esc(c.t('footer.home'))}</a>
-      <a href="${c.link()}#tools">${esc(c.t('footer.tools'))}</a>
-      <a href="${SITE.repo}" target="_blank" rel="noopener">${esc(c.t('footer.repo'))}</a>
-      <a href="${c.link()}#privacy">${esc(c.t('footer.privacy'))}</a>
-    </div>
-    <div class="footer-social">
-      <h3>${esc(c.t('footer.follow'))}</h3>
-      <div class="footer-social-icons">
-        <a href="${SITE.repo}" target="_blank" rel="noopener" aria-label="${esc(c.t('footer.github'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-4.75 0-2.8-4.31-4.88-8.39-5.43a20.1 20.1 0 0 0-3.28-.25c-8.94 0-17.5 3.88-17.5 8.66a20.13 20.13 0 0 0 1.94 5.76c-.93-.23-1.76-.6-2.55-1.17-.09-.23-.17-.47-.25-.75a1 1 0 0 1 .04-.42c1.7-2.73 5.5-3.57 8.63-1.95a20.6 20.6 0 0 1 3.52-.6c7.17 0 13.52 4.3 13.52 9.47 0 1.36-.12 2.67-.31 3.96 1.05-.08 2.1-.15 3.17-.38 1.43-.31 2.5-.82 3.14-1.7"/></svg></a>
-        <a href="https://www.facebook.com/palawancollective" target="_blank" rel="noopener" aria-label="${esc(c.t('footer.facebook'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-        <a href="https://x.com/merqato" target="_blank" rel="noopener" aria-label="${esc(c.t('footer.twitter'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
-        <a href="https://www.instagram.com/merqatodigital" target="_blank" rel="noopener" aria-label="${esc(c.t('footer.instagram'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><circle cx="17.5" cy="6.5" r="1.25"/></svg></a>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-identity">
+        <a class="footer-wordmark" href="${c.link()}" aria-label="${esc(SITE.name)}">
+          <svg viewBox="0 0 120 72" fill="currentColor" aria-hidden="true"><path d="M4 10H28L56 62H38L16 22H4V10Z"/><path d="M34 10H54L82 62H64L42 22H34V10Z"/><path d="M62 10H82L104 50H116V62H92L70 22H62V10Z"/></svg>
+          <span class="wordmark">merQato<span class="wordmark-accent"> Tools</span></span>
+        </a>
+        <a class="footer-email" href="mailto:david@merqato.digital">david@merqato.digital</a>
+        <div class="footer-social">
+          <a href="${SITE.repo}"${external} aria-label="${esc(c.t('footer.github'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
+          <a href="https://www.facebook.com/palawancollective"${external} aria-label="${esc(c.t('footer.facebook'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://x.com/merqato"${external} aria-label="${esc(c.t('footer.twitter'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.5L20 20h-4.5L4 4Z"/><path d="M5 20l6.4-7.3M13.2 10.6 19 4"/></svg></a>
+          <a href="https://www.instagram.com/merqatodigital"${external} aria-label="${esc(c.t('footer.instagram'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><circle cx="17.5" cy="6.5" r="1.25"/></svg></a>
+        </div>
       </div>
+      <nav class="footer-nav" aria-label="${esc(c.t('footer.links'))}">
+        <a href="${c.link()}#tools">${esc(c.t('footer.allTools'))}</a>
+        ${FORMAT_ORDER.map((f) => `<a href="${c.link()}#${f}">${esc(format(f))}</a>`).join('')}
+        <a href="https://merqato.digital/"${external}>merQato.digital${arrow}</a>
+        <a href="${SITE.repo}"${external}>${esc(c.t('footer.repo'))}${arrow}</a>
+      </nav>
     </div>
-    <div class="footer-copy">
-      <p>${esc(c.t('footer.copyright'))} ${new Date().getFullYear()} MerQato Digital / Palawan Collective</p>
-      <p><a href="https://merqato.digital" target="_blank" rel="noopener">${esc(c.t('footer.mainSite'))}</a></p>
+    <details class="footer-details">
+      <summary>${esc(c.t('footer.privacy'))} · ${esc(c.t('footer.license'))}</summary>
+      <div class="footer-notes">
+        <p>${esc(c.t('footer.privacyNotice'))}</p>
+        <p>${esc(c.t('footer.openSourceNotice'))}</p>
+        <p>${esc(c.t('footer.builtOn'))} · <a href="${SITE.repo}/blob/main/THIRD_PARTY_NOTICES.md"${external}>${esc(c.t('footer.licenses'))}</a> · <a href="${c.link()}#privacy">${esc(c.t('footer.privacy'))}</a> · <a href="${SITE.repo}/issues"${external}>${esc(c.t('footer.feedback'))}</a></p>
+      </div>
+    </details>
+    <div class="footer-legal">
+      <span>© ${year} MerQato Tools / Palawan Collective</span>
+      <span>${esc(c.t('footer.location'))}</span>
+      <span><a href="https://merqato.digital/"${external}>${esc(c.t('footer.admin'))}</a> · <a href="${SITE.repo}"${external}>GitHub</a></span>
     </div>
   </div>
 </footer>`;
